@@ -1,106 +1,130 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>خدمة سوس | منصة الشغل والتدريب ببلفاع والنواحي</title>
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
 
     <!-- الخلفية المستقبلية للموقع كامل -->
     <!-- ================= الخلفية: موجات 3D كحلية (SVG + CSS فقط) ================= -->
     <div id="sceneWrap" aria-hidden="true">
-      <div id="scene">
-        <svg id="sceneSvg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="dakhla.jpg">
-          <defs>
-            <linearGradient id="navyBg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#22304f"/>
-              <stop offset="45%" stop-color="#1c2743"/>
-              <stop offset="100%" stop-color="#151d33"/>
-            </linearGradient>
-            <linearGradient id="waveDark" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#44567f"/>
-              <stop offset="70%" stop-color="#33456b"/>
-              <stop offset="100%" stop-color="#243154"/>
-            </linearGradient>
-            <linearGradient id="waveMid" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#8496b8"/>
-              <stop offset="55%" stop-color="#63779e"/>
-              <stop offset="100%" stop-color="#42557e"/>
-            </linearGradient>
-            <linearGradient id="waveLight" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#8f98a9"/>
-              <stop offset="70%" stop-color="#8b95a8"/>
-              <stop offset="100%" stop-color="#7b879e"/>
-            </linearGradient>
-            <linearGradient id="edgeGlow" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-              <stop offset="72%" stop-color="#ffffff" stop-opacity="0"/>
-              <stop offset="100%" stop-color="#ffffff" stop-opacity=".10"/>
-            </linearGradient>
-            <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
-              <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
-              <stop offset="100%" stop-color="#050912" stop-opacity=".38"/>
-            </radialGradient>
-          </defs>
-          <rect x="0" y="0" width="1440" height="900" fill="url(#navyBg)"/>
+        <div id="scene">
+            <svg id="sceneSvg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="dakhla.jpg">
+                <defs>
+                    <linearGradient id="navyBg" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#22304f" />
+                        <stop offset="45%" stop-color="#1c2743" />
+                        <stop offset="100%" stop-color="#151d33" />
+                    </linearGradient>
+                    <linearGradient id="waveDark" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#44567f" />
+                        <stop offset="70%" stop-color="#33456b" />
+                        <stop offset="100%" stop-color="#243154" />
+                    </linearGradient>
+                    <linearGradient id="waveMid" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#8496b8" />
+                        <stop offset="55%" stop-color="#63779e" />
+                        <stop offset="100%" stop-color="#42557e" />
+                    </linearGradient>
+                    <linearGradient id="waveLight" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#8f98a9" />
+                        <stop offset="70%" stop-color="#8b95a8" />
+                        <stop offset="100%" stop-color="#7b879e" />
+                    </linearGradient>
+                    <linearGradient id="edgeGlow" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+                        <stop offset="72%" stop-color="#ffffff" stop-opacity="0" />
+                        <stop offset="100%" stop-color="#ffffff" stop-opacity=".10" />
+                    </linearGradient>
+                    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+                        <stop offset="0%" stop-color="#000000" stop-opacity="0" />
+                        <stop offset="100%" stop-color="#050912" stop-opacity=".38" />
+                    </radialGradient>
+                </defs>
+                <rect x="0" y="0" width="1440" height="900" fill="url(#navyBg)" />
 
-          <!-- طبقات الموجات 3D -->
-          <g class="waves w3">
-            <path d="M0,-30 L589.9,-30 L588.8,-18 L583.6,-6 L574.3,6 L561.7,18 L546.7,30 L530.7,42 L515.0,54 L500.7,66 L488.9,78 L480.0,90 L474.3,102 L471.4,114 L470.6,126 L471.3,138 L472.5,150 L473.7,162 L474.5,174 L475.0,186 L475.3,198 L476.1,210 L478.2,222 L482.3,234 L488.9,246 L498.4,258 L510.5,270 L524.8,282 L540.2,294 L555.5,306 L569.4,318 L580.7,330 L588.4,342 L591.9,354 L591.1,366 L586.5,378 L578.6,390 L568.7,402 L557.8,414 L546.9,426 L537.0,438 L528.5,450 L521.5,462 L515.7,474 L510.7,486 L505.7,498 L500.2,510 L493.8,522 L486.3,534 L478.0,546 L469.5,558 L461.7,570 L455.7,582 L452.4,594 L452.6,606 L456.9,618 L465.2,630 L477.0,642 L491.6,654 L507.8,666 L524.0,678 L539.2,690 L552.1,702 L562.1,714 L568.8,726 L572.2,738 L573.0,750 L571.9,762 L569.7,774 L567.1,786 L564.9,798 L563.1,810 L561.6,822 L560.1,834 L557.9,846 L554.2,858 L548.3,870 L540.0,882 L529.0,894 L515.9,906 L501.3,918 L486.3,930 L472.3,942 L460.5,954 L0,960 Z" fill="url(#waveDark)"/>
-            <path d="M589.9,-30 L588.8,-18 L583.6,-6 L574.3,6 L561.7,18 L546.7,30 L530.7,42 L515.0,54 L500.7,66 L488.9,78 L480.0,90 L474.3,102 L471.4,114 L470.6,126 L471.3,138 L472.5,150 L473.7,162 L474.5,174 L475.0,186 L475.3,198 L476.1,210 L478.2,222 L482.3,234 L488.9,246 L498.4,258 L510.5,270 L524.8,282 L540.2,294 L555.5,306 L569.4,318 L580.7,330 L588.4,342 L591.9,354 L591.1,366 L586.5,378 L578.6,390 L568.7,402 L557.8,414 L546.9,426 L537.0,438 L528.5,450 L521.5,462 L515.7,474 L510.7,486 L505.7,498 L500.2,510 L493.8,522 L486.3,534 L478.0,546 L469.5,558 L461.7,570 L455.7,582 L452.4,594 L452.6,606 L456.9,618 L465.2,630 L477.0,642 L491.6,654 L507.8,666 L524.0,678 L539.2,690 L552.1,702 L562.1,714 L568.8,726 L572.2,738 L573.0,750 L571.9,762 L569.7,774 L567.1,786 L564.9,798 L563.1,810 L561.6,822 L560.1,834 L557.9,846 L554.2,858 L548.3,870 L540.0,882 L529.0,894 L515.9,906 L501.3,918 L486.3,930 L472.3,942 L460.5,954" fill="none" stroke="rgba(150,175,225,0.16)" stroke-width="2"/>
-          </g>
-          <g class="waves w2">
-            <path d="M0,-30 L434.4,-30 L449.5,-18 L463.5,-6 L474.5,6 L480.8,18 L481.1,30 L474.9,42 L462.6,54 L445.5,66 L425.3,78 L404.2,90 L384.2,102 L367.1,114 L354.0,126 L345.2,138 L340.2,150 L338.0,162 L337.3,174 L337.1,186 L336.3,198 L334.7,210 L332.7,222 L331.1,234 L331.3,246 L334.6,258 L342.1,270 L354.2,282 L370.9,294 L391.0,306 L412.8,318 L434.3,330 L453.2,342 L467.7,354 L476.5,366 L478.9,378 L475.4,390 L467.0,402 L455.4,414 L442.4,426 L429.5,438 L418.1,450 L408.5,462 L400.8,474 L394.1,486 L387.5,498 L379.8,510 L370.4,522 L358.9,534 L345.8,546 L332.1,558 L319.5,570 L309.8,582 L304.7,594 L305.4,606 L312.5,618 L325.5,630 L343.4,642 L364.3,654 L386.1,666 L406.6,678 L424.0,690 L437.2,702 L445.9,714 L450.3,726 L451.4,738 L450.6,750 L449.2,762 L448.0,774 L447.7,786 L448.0,798 L448.0,810 L446.6,822 L442.6,834 L434.8,846 L422.6,858 L406.2,870 L386.6,882 L365.4,894 L344.5,906 L326.3,918 L312.5,930 L304.6,942 L303.1,954 L0,960 Z" fill="url(#waveMid)"/>
-            <path d="M434.4,-30 L449.5,-18 L463.5,-6 L474.5,6 L480.8,18 L481.1,30 L474.9,42 L462.6,54 L445.5,66 L425.3,78 L404.2,90 L384.2,102 L367.1,114 L354.0,126 L345.2,138 L340.2,150 L338.0,162 L337.3,174 L337.1,186 L336.3,198 L334.7,210 L332.7,222 L331.1,234 L331.3,246 L334.6,258 L342.1,270 L354.2,282 L370.9,294 L391.0,306 L412.8,318 L434.3,330 L453.2,342 L467.7,354 L476.5,366 L478.9,378 L475.4,390 L467.0,402 L455.4,414 L442.4,426 L429.5,438 L418.1,450 L408.5,462 L400.8,474 L394.1,486 L387.5,498 L379.8,510 L370.4,522 L358.9,534 L345.8,546 L332.1,558 L319.5,570 L309.8,582 L304.7,594 L305.4,606 L312.5,618 L325.5,630 L343.4,642 L364.3,654 L386.1,666 L406.6,678 L424.0,690 L437.2,702 L445.9,714 L450.3,726 L451.4,738 L450.6,750 L449.2,762 L448.0,774 L447.7,786 L448.0,798 L448.0,810 L446.6,822 L442.6,834 L434.8,846 L422.6,858 L406.2,870 L386.6,882 L365.4,894 L344.5,906 L326.3,918 L312.5,930 L304.6,942 L303.1,954" fill="none" stroke="rgba(190,210,245,0.22)" stroke-width="2.4"/>
-          </g>
-          <g class="waves w1">
-            <path d="M0,-30 L254.9,-30 L277.0,-18 L297.5,-6 L314.1,6 L325.3,18 L330.5,30 L330.2,42 L325.9,54 L319.2,66 L311.9,78 L305.3,90 L299.8,102 L295.2,114 L290.3,126 L284.1,138 L275.2,150 L263.1,162 L248.2,174 L231.7,186 L215.4,198 L201.8,210 L193.0,222 L190.7,234 L195.5,246 L207.0,258 L223.6,270 L242.9,282 L262.5,294 L280.1,306 L293.9,318 L303.5,330 L308.9,342 L311.4,354 L312.3,366 L312.9,378 L314.2,390 L316.1,402 L318.0,414 L318.6,426 L316.2,438 L309.6,450 L298.0,462 L281.8,474 L262.1,486 L241.1,498 L221.5,510 L205.7,522 L195.7,534 L192.6,546 L196.2,558 L205.5,570 L218.6,582 L233.2,594 L247.2,606 L259.2,618 L268.7,630 L276.0,642 L282.0,654 L287.9,666 L294.9,678 L303.4,690 L313.1,702 L323.0,714 L331.3,726 L336.0,738 L335.3,750 L328.4,762 L315.3,774 L297.0,786 L275.6,798 L253.7,810 L233.9,822 L218.5,834 L208.8,846 L205.1,858 L206.5,870 L211.7,882 L218.6,894 L225.8,906 L232.2,918 L237.4,930 L242.0,942 L247.0,954 L0,960 Z" fill="url(#waveLight)"/>
-            <path d="M254.9,-30 L277.0,-18 L297.5,-6 L314.1,6 L325.3,18 L330.5,30 L330.2,42 L325.9,54 L319.2,66 L311.9,78 L305.3,90 L299.8,102 L295.2,114 L290.3,126 L284.1,138 L275.2,150 L263.1,162 L248.2,174 L231.7,186 L215.4,198 L201.8,210 L193.0,222 L190.7,234 L195.5,246 L207.0,258 L223.6,270 L242.9,282 L262.5,294 L280.1,306 L293.9,318 L303.5,330 L308.9,342 L311.4,354 L312.3,366 L312.9,378 L314.2,390 L316.1,402 L318.0,414 L318.6,426 L316.2,438 L309.6,450 L298.0,462 L281.8,474 L262.1,486 L241.1,498 L221.5,510 L205.7,522 L195.7,534 L192.6,546 L196.2,558 L205.5,570 L218.6,582 L233.2,594 L247.2,606 L259.2,618 L268.7,630 L276.0,642 L282.0,654 L287.9,666 L294.9,678 L303.4,690 L313.1,702 L323.0,714 L331.3,726 L336.0,738 L335.3,750 L328.4,762 L315.3,774 L297.0,786 L275.6,798 L253.7,810 L233.9,822 L218.5,834 L208.8,846 L205.1,858 L206.5,870 L211.7,882 L218.6,894 L225.8,906 L232.2,918 L237.4,930 L242.0,942 L247.0,954" fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="2.6"/>
-          </g>
-          <!-- لمعة عمودية ناعمة على الحافة -->
-          <path class="waveGlow" d="M0,-30 L254.9,-30 L277.0,-18 L297.5,-6 L314.1,6 L325.3,18 L330.5,30 L330.2,42 L325.9,54 L319.2,66 L311.9,78 L305.3,90 L299.8,102 L295.2,114 L290.3,126 L284.1,138 L275.2,150 L263.1,162 L248.2,174 L231.7,186 L215.4,198 L201.8,210 L193.0,222 L190.7,234 L195.5,246 L207.0,258 L223.6,270 L242.9,282 L262.5,294 L280.1,306 L293.9,318 L303.5,330 L308.9,342 L311.4,354 L312.3,366 L312.9,378 L314.2,390 L316.1,402 L318.0,414 L318.6,426 L316.2,438 L309.6,450 L298.0,462 L281.8,474 L262.1,486 L241.1,498 L221.5,510 L205.7,522 L195.7,534 L192.6,546 L196.2,558 L205.5,570 L218.6,582 L233.2,594 L247.2,606 L259.2,618 L268.7,630 L276.0,642 L282.0,654 L287.9,666 L294.9,678 L303.4,690 L313.1,702 L323.0,714 L331.3,726 L336.0,738 L335.3,750 L328.4,762 L315.3,774 L297.0,786 L275.6,798 L253.7,810 L233.9,822 L218.5,834 L208.8,846 L205.1,858 L206.5,870 L211.7,882 L218.6,894 L225.8,906 L232.2,918 L237.4,930 L242.0,942 L247.0,954 L0,960 Z" fill="url(#edgeGlow)"/>
-          <rect x="0" y="0" width="1440" height="900" fill="url(#vignette)"/>
-        </svg>
-      </div>
+                <!-- طبقات الموجات 3D -->
+                <g class="waves w3">
+                    <path
+                        d="M0,-30 L589.9,-30 L588.8,-18 L583.6,-6 L574.3,6 L561.7,18 L546.7,30 L530.7,42 L515.0,54 L500.7,66 L488.9,78 L480.0,90 L474.3,102 L471.4,114 L470.6,126 L471.3,138 L472.5,150 L473.7,162 L474.5,174 L475.0,186 L475.3,198 L476.1,210 L478.2,222 L482.3,234 L488.9,246 L498.4,258 L510.5,270 L524.8,282 L540.2,294 L555.5,306 L569.4,318 L580.7,330 L588.4,342 L591.9,354 L591.1,366 L586.5,378 L578.6,390 L568.7,402 L557.8,414 L546.9,426 L537.0,438 L528.5,450 L521.5,462 L515.7,474 L510.7,486 L505.7,498 L500.2,510 L493.8,522 L486.3,534 L478.0,546 L469.5,558 L461.7,570 L455.7,582 L452.4,594 L452.6,606 L456.9,618 L465.2,630 L477.0,642 L491.6,654 L507.8,666 L524.0,678 L539.2,690 L552.1,702 L562.1,714 L568.8,726 L572.2,738 L573.0,750 L571.9,762 L569.7,774 L567.1,786 L564.9,798 L563.1,810 L561.6,822 L560.1,834 L557.9,846 L554.2,858 L548.3,870 L540.0,882 L529.0,894 L515.9,906 L501.3,918 L486.3,930 L472.3,942 L460.5,954 L0,960 Z"
+                        fill="url(#waveDark)" />
+                    <path
+                        d="M589.9,-30 L588.8,-18 L583.6,-6 L574.3,6 L561.7,18 L546.7,30 L530.7,42 L515.0,54 L500.7,66 L488.9,78 L480.0,90 L474.3,102 L471.4,114 L470.6,126 L471.3,138 L472.5,150 L473.7,162 L474.5,174 L475.0,186 L475.3,198 L476.1,210 L478.2,222 L482.3,234 L488.9,246 L498.4,258 L510.5,270 L524.8,282 L540.2,294 L555.5,306 L569.4,318 L580.7,330 L588.4,342 L591.9,354 L591.1,366 L586.5,378 L578.6,390 L568.7,402 L557.8,414 L546.9,426 L537.0,438 L528.5,450 L521.5,462 L515.7,474 L510.7,486 L505.7,498 L500.2,510 L493.8,522 L486.3,534 L478.0,546 L469.5,558 L461.7,570 L455.7,582 L452.4,594 L452.6,606 L456.9,618 L465.2,630 L477.0,642 L491.6,654 L507.8,666 L524.0,678 L539.2,690 L552.1,702 L562.1,714 L568.8,726 L572.2,738 L573.0,750 L571.9,762 L569.7,774 L567.1,786 L564.9,798 L563.1,810 L561.6,822 L560.1,834 L557.9,846 L554.2,858 L548.3,870 L540.0,882 L529.0,894 L515.9,906 L501.3,918 L486.3,930 L472.3,942 L460.5,954"
+                        fill="none" stroke="rgba(150,175,225,0.16)" stroke-width="2" />
+                </g>
+                <g class="waves w2">
+                    <path
+                        d="M0,-30 L434.4,-30 L449.5,-18 L463.5,-6 L474.5,6 L480.8,18 L481.1,30 L474.9,42 L462.6,54 L445.5,66 L425.3,78 L404.2,90 L384.2,102 L367.1,114 L354.0,126 L345.2,138 L340.2,150 L338.0,162 L337.3,174 L337.1,186 L336.3,198 L334.7,210 L332.7,222 L331.1,234 L331.3,246 L334.6,258 L342.1,270 L354.2,282 L370.9,294 L391.0,306 L412.8,318 L434.3,330 L453.2,342 L467.7,354 L476.5,366 L478.9,378 L475.4,390 L467.0,402 L455.4,414 L442.4,426 L429.5,438 L418.1,450 L408.5,462 L400.8,474 L394.1,486 L387.5,498 L379.8,510 L370.4,522 L358.9,534 L345.8,546 L332.1,558 L319.5,570 L309.8,582 L304.7,594 L305.4,606 L312.5,618 L325.5,630 L343.4,642 L364.3,654 L386.1,666 L406.6,678 L424.0,690 L437.2,702 L445.9,714 L450.3,726 L451.4,738 L450.6,750 L449.2,762 L448.0,774 L447.7,786 L448.0,798 L448.0,810 L446.6,822 L442.6,834 L434.8,846 L422.6,858 L406.2,870 L386.6,882 L365.4,894 L344.5,906 L326.3,918 L312.5,930 L304.6,942 L303.1,954 L0,960 Z"
+                        fill="url(#waveMid)" />
+                    <path
+                        d="M434.4,-30 L449.5,-18 L463.5,-6 L474.5,6 L480.8,18 L481.1,30 L474.9,42 L462.6,54 L445.5,66 L425.3,78 L404.2,90 L384.2,102 L367.1,114 L354.0,126 L345.2,138 L340.2,150 L338.0,162 L337.3,174 L337.1,186 L336.3,198 L334.7,210 L332.7,222 L331.1,234 L331.3,246 L334.6,258 L342.1,270 L354.2,282 L370.9,294 L391.0,306 L412.8,318 L434.3,330 L453.2,342 L467.7,354 L476.5,366 L478.9,378 L475.4,390 L467.0,402 L455.4,414 L442.4,426 L429.5,438 L418.1,450 L408.5,462 L400.8,474 L394.1,486 L387.5,498 L379.8,510 L370.4,522 L358.9,534 L345.8,546 L332.1,558 L319.5,570 L309.8,582 L304.7,594 L305.4,606 L312.5,618 L325.5,630 L343.4,642 L364.3,654 L386.1,666 L406.6,678 L424.0,690 L437.2,702 L445.9,714 L450.3,726 L451.4,738 L450.6,750 L449.2,762 L448.0,774 L447.7,786 L448.0,798 L448.0,810 L446.6,822 L442.6,834 L434.8,846 L422.6,858 L406.2,870 L386.6,882 L365.4,894 L344.5,906 L326.3,918 L312.5,930 L304.6,942 L303.1,954"
+                        fill="none" stroke="rgba(190,210,245,0.22)" stroke-width="2.4" />
+                </g>
+                <g class="waves w1">
+                    <path
+                        d="M0,-30 L254.9,-30 L277.0,-18 L297.5,-6 L314.1,6 L325.3,18 L330.5,30 L330.2,42 L325.9,54 L319.2,66 L311.9,78 L305.3,90 L299.8,102 L295.2,114 L290.3,126 L284.1,138 L275.2,150 L263.1,162 L248.2,174 L231.7,186 L215.4,198 L201.8,210 L193.0,222 L190.7,234 L195.5,246 L207.0,258 L223.6,270 L242.9,282 L262.5,294 L280.1,306 L293.9,318 L303.5,330 L308.9,342 L311.4,354 L312.3,366 L312.9,378 L314.2,390 L316.1,402 L318.0,414 L318.6,426 L316.2,438 L309.6,450 L298.0,462 L281.8,474 L262.1,486 L241.1,498 L221.5,510 L205.7,522 L195.7,534 L192.6,546 L196.2,558 L205.5,570 L218.6,582 L233.2,594 L247.2,606 L259.2,618 L268.7,630 L276.0,642 L282.0,654 L287.9,666 L294.9,678 L303.4,690 L313.1,702 L323.0,714 L331.3,726 L336.0,738 L335.3,750 L328.4,762 L315.3,774 L297.0,786 L275.6,798 L253.7,810 L233.9,822 L218.5,834 L208.8,846 L205.1,858 L206.5,870 L211.7,882 L218.6,894 L225.8,906 L232.2,918 L237.4,930 L242.0,942 L247.0,954 L0,960 Z"
+                        fill="url(#waveLight)" />
+                    <path
+                        d="M254.9,-30 L277.0,-18 L297.5,-6 L314.1,6 L325.3,18 L330.5,30 L330.2,42 L325.9,54 L319.2,66 L311.9,78 L305.3,90 L299.8,102 L295.2,114 L290.3,126 L284.1,138 L275.2,150 L263.1,162 L248.2,174 L231.7,186 L215.4,198 L201.8,210 L193.0,222 L190.7,234 L195.5,246 L207.0,258 L223.6,270 L242.9,282 L262.5,294 L280.1,306 L293.9,318 L303.5,330 L308.9,342 L311.4,354 L312.3,366 L312.9,378 L314.2,390 L316.1,402 L318.0,414 L318.6,426 L316.2,438 L309.6,450 L298.0,462 L281.8,474 L262.1,486 L241.1,498 L221.5,510 L205.7,522 L195.7,534 L192.6,546 L196.2,558 L205.5,570 L218.6,582 L233.2,594 L247.2,606 L259.2,618 L268.7,630 L276.0,642 L282.0,654 L287.9,666 L294.9,678 L303.4,690 L313.1,702 L323.0,714 L331.3,726 L336.0,738 L335.3,750 L328.4,762 L315.3,774 L297.0,786 L275.6,798 L253.7,810 L233.9,822 L218.5,834 L208.8,846 L205.1,858 L206.5,870 L211.7,882 L218.6,894 L225.8,906 L232.2,918 L237.4,930 L242.0,942 L247.0,954"
+                        fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="2.6" />
+                </g>
+                <!-- لمعة عمودية ناعمة على الحافة -->
+                <path class="waveGlow"
+                    d="M0,-30 L254.9,-30 L277.0,-18 L297.5,-6 L314.1,6 L325.3,18 L330.5,30 L330.2,42 L325.9,54 L319.2,66 L311.9,78 L305.3,90 L299.8,102 L295.2,114 L290.3,126 L284.1,138 L275.2,150 L263.1,162 L248.2,174 L231.7,186 L215.4,198 L201.8,210 L193.0,222 L190.7,234 L195.5,246 L207.0,258 L223.6,270 L242.9,282 L262.5,294 L280.1,306 L293.9,318 L303.5,330 L308.9,342 L311.4,354 L312.3,366 L312.9,378 L314.2,390 L316.1,402 L318.0,414 L318.6,426 L316.2,438 L309.6,450 L298.0,462 L281.8,474 L262.1,486 L241.1,498 L221.5,510 L205.7,522 L195.7,534 L192.6,546 L196.2,558 L205.5,570 L218.6,582 L233.2,594 L247.2,606 L259.2,618 L268.7,630 L276.0,642 L282.0,654 L287.9,666 L294.9,678 L303.4,690 L313.1,702 L323.0,714 L331.3,726 L336.0,738 L335.3,750 L328.4,762 L315.3,774 L297.0,786 L275.6,798 L253.7,810 L233.9,822 L218.5,834 L208.8,846 L205.1,858 L206.5,870 L211.7,882 L218.6,894 L225.8,906 L232.2,918 L237.4,930 L242.0,942 L247.0,954 L0,960 Z"
+                    fill="url(#edgeGlow)" />
+                <rect x="0" y="0" width="1440" height="900" fill="url(#vignette)" />
+            </svg>
+        </div>
     </div>
 
     <!-- ================= شاشة الدخول (dkhla) ================= -->
     <div id="enterScreen">
-      <div class="enter-bg">
-        <img src="dakhla.jpg" alt="">
-      </div>
-      <div class="enter-veil"></div>
-
-      <div class="enter-content">
-        <span class="enter-badge" data-fr="🚀 La plateforme locale n°1 des métiers à Belfaa" data-en="🚀 The #1 local trades platform in Belfaa">🚀 المنصة المحلية الأولى للحرف والمهن ببلفاع</span>
-
-        <h1 class="enter-title" data-fr="Trouve ton emploi ou ton <span>stage</span>" data-en="Find your job or <span>internship</span>">لقى خدمتك ولا <span>سْطاجك</span></h1>
-
-        <p class="enter-desc" data-fr="Agriculture, mécanique, menuiserie, coiffure, cafés et stations de conditionnement... tout au même endroit, contact direct par WhatsApp." data-en="Farming, mechanics, carpentry, barbering, cafés and packing stations... all in one place, direct WhatsApp contact.">فلاحة، ميكانيك، نجارة، حلاقة، مقاهي ومحطات التلفيف... كلشي مجموع فبلاصة وحدة وتواصل مباشر عبر واتساب.</p>
-
-        <div class="enter-buttons">
-          <button type="button" id="enterBtn" class="enter-btn primary" data-fr="Entrer sur le site →" data-en="Enter the site →">دخول للموقع →</button>
-          <button type="button" id="demoBtn" class="enter-btn ghost" data-fr="Voir la démo" data-en="Watch demo">شوف الديمو</button>
+        <div class="enter-bg">
+            <img src="dakhla.jpg" alt="">
         </div>
-      </div>
+        <div class="enter-veil"></div>
 
-      <div class="enter-scroll-hint" data-fr="SCROLL" data-en="SCROLL">SCROLL <span>↓</span></div>
+        <div class="enter-content">
+            <span class="enter-badge" data-fr="🚀 La plateforme locale n°1 des métiers à Belfaa"
+                data-en="🚀 The #1 local trades platform in Belfaa">🚀 المنصة المحلية الأولى للحرف والمهن ببلفاع</span>
+
+            <h1 class="enter-title" data-fr="Trouve ton emploi ou ton <span>stage</span>"
+                data-en="Find your job or <span>internship</span>">لقى خدمتك ولا <span>سْطاجك</span></h1>
+
+            <p class="enter-desc"
+                data-fr="Agriculture, mécanique, menuiserie, coiffure, cafés et stations de conditionnement... tout au même endroit, contact direct par WhatsApp."
+                data-en="Farming, mechanics, carpentry, barbering, cafés and packing stations... all in one place, direct WhatsApp contact.">
+                فلاحة، ميكانيك، نجارة، حلاقة، مقاهي ومحطات التلفيف... كلشي مجموع فبلاصة وحدة وتواصل مباشر عبر واتساب.
+            </p>
+
+            <div class="enter-buttons">
+                <button type="button" id="enterBtn" class="enter-btn primary" data-fr="Entrer sur le site →"
+                    data-en="Enter the site →">دخول للموقع →</button>
+                <button type="button" id="demoBtn" class="enter-btn ghost" data-fr="Voir la démo"
+                    data-en="Watch demo">شوف الديمو</button>
+            </div>
+        </div>
+
+        <div class="enter-scroll-hint" data-fr="SCROLL" data-en="SCROLL">SCROLL <span>↓</span></div>
 
     </div>
 
     <!-- شريط الديمو (مستقل باش يبقى يخدم من بعد الدخلة) -->
     <div id="demoBar">
-      <span id="demoLabel"></span>
-      <button type="button" id="demoStop" data-fr="Arrêter" data-en="Stop">إيقاف</button>
+        <span id="demoLabel"></span>
+        <button type="button" id="demoStop" data-fr="Arrêter" data-en="Stop">إيقاف</button>
     </div>
 
     <div id="scrollBar" aria-hidden="true"></div>
 
     <header class="site-header no-print">
         <div class="nav-pill">
-        
+
             <a href="#" class="logo" onclick="showHomePage()">
                 <img src="logo.png" alt="لوغو" class="logo-img" onerror="this.style.display='none'">
                 <span class="logo-text">خدمات <span>سوس</span>
@@ -109,36 +133,56 @@
             </a>
 
             <nav class="nav-links" aria-label="القائمة الرئيسية">
-                <a href="#" class="nav-link active" data-nav="home" onclick="return showHomePage()" data-fr="Accueil" data-en="Home">الرئيسية</a>
-                <a href="#" class="nav-link" data-nav="services" onclick="return showServicesPage()" data-fr="Offres de services" data-en="Service offers">عروض الخدمات</a>
-                <a href="#" class="nav-link" data-nav="stage" onclick="return showStagePage()" data-fr="Offres de stage" data-en="Internship offers">عروض Stage</a>
-                <a href="#available" class="nav-link" onclick="return goAvailable()" data-fr="Disponibles" data-en="Available">واجدين يخدمو</a>
-                <a href="#" class="nav-link" data-nav="how" onclick="return showHowPage()" data-fr="Comment ça marche ?" data-en="How it works?">كيفاش كيخدم؟</a>
+                <a href="#" class="nav-link active" data-nav="home" onclick="return showHomePage()" data-fr="Accueil"
+                    data-en="Home">الرئيسية</a>
+                <a href="#" class="nav-link" data-nav="services" onclick="return showServicesPage()"
+                    data-fr="Offres de services" data-en="Service offers">عروض الخدمات</a>
+                <a href="#" class="nav-link" data-nav="stage" onclick="return showStagePage()" data-fr="Offres de stage"
+                    data-en="Internship offers">عروض Stage</a>
+                <a href="#available" class="nav-link" onclick="return goAvailable()" data-fr="Disponibles"
+                    data-en="Available">واجدين يخدمو</a>
+                <a href="#" class="nav-link" data-nav="how" onclick="return showHowPage()" data-fr="Comment ça marche ?"
+                    data-en="How it works?">كيفاش كيخدم؟</a>
             </nav>
 
             <div class="nav-actions">
-                <a href="#" class="btn-circle btn-circle-solid" onclick="showCVPage()" title="صاوب CV فابور" data-title-fr="Créer un CV gratuit" data-title-en="Build a free CV">CV</a>
-                <a href="https://wa.me/212786390922?text=بغيت+نحط+إعلان+خدمة" target="_blank" rel="noopener" class="btn-circle btn-circle-outline" title="+ حط إعلانك" data-title-fr="Déposer une annonce" data-title-en="Post a listing">+</a>
+                <a href="#" class="btn-circle btn-circle-solid" onclick="showCVPage()" title="صاوب CV فابور"
+                    data-title-fr="Créer un CV gratuit" data-title-en="Build a free CV">CV</a>
+                <a href="https://wa.me/212786390922?text=بغيت+نحط+إعلان+خدمة" target="_blank" rel="noopener"
+                    class="btn-circle btn-circle-outline" title="+ حط إعلانك" data-title-fr="Déposer une annonce"
+                    data-title-en="Post a listing">+</a>
 
                 <div class="dropdown" id="langDropdown">
-                    <button type="button" class="btn-circle btn-circle-outline btn-lang" id="langBtn" title="اللغة" data-title-fr="Langue" data-title-en="Language" aria-label="اللغة"><span id="langCurrent">AR</span></button>
+                    <button type="button" class="btn-circle btn-circle-outline btn-lang" id="langBtn" title="اللغة"
+                        data-title-fr="Langue" data-title-en="Language" aria-label="اللغة"><span
+                            id="langCurrent">AR</span></button>
                     <div class="dropdown-panel lang-panel">
-                        <button type="button" class="lang-opt active" data-lang-opt="ar" lang="ar" dir="rtl">العربية</button>
+                        <button type="button" class="lang-opt active" data-lang-opt="ar" lang="ar"
+                            dir="rtl">العربية</button>
                         <button type="button" class="lang-opt" data-lang-opt="fr" lang="fr">Français</button>
                         <button type="button" class="lang-opt" data-lang-opt="en" lang="en">English</button>
                     </div>
                 </div>
 
                 <div class="dropdown" id="burgerDropdown">
-                    <button type="button" class="btn-circle btn-circle-outline btn-burger" id="burgerBtn" title="القائمة" data-title-fr="Menu" data-title-en="Menu" aria-label="القائمة"><span></span><span></span><span></span></button>
+                    <button type="button" class="btn-circle btn-circle-outline btn-burger" id="burgerBtn"
+                        title="القائمة" data-title-fr="Menu" data-title-en="Menu"
+                        aria-label="القائمة"><span></span><span></span><span></span></button>
                     <div class="dropdown-panel burger-panel">
-                        <a href="#" data-nav="home" onclick="return showHomePage()" data-fr="Accueil" data-en="Home">الرئيسية</a>
-                        <a href="#" data-nav="services" onclick="return showServicesPage()" data-fr="Offres de services" data-en="Service offers">عروض الخدمات</a>
-                        <a href="#" data-nav="stage" onclick="return showStagePage()" data-fr="Offres de stage" data-en="Internship offers">عروض Stage</a>
-                        <a href="#available" onclick="return goAvailable()" data-fr="Disponibles" data-en="Available">واجدين يخدمو</a>
-                        <a href="#" data-nav="how" onclick="return showHowPage()" data-fr="Comment ça marche ?" data-en="How it works?">كيفاش كيخدم؟</a>
-                        <a href="#" onclick="showCVPage()" data-fr="Créer un CV gratuit" data-en="Free CV builder">صاوب CV فابور</a>
-                        <a href="https://wa.me/212786390922?text=بغيت+نحط+إعلان+خدمة" target="_blank" rel="noopener" data-fr="+ Déposer une annonce" data-en="+ Post a listing">+ حط إعلانك</a>
+                        <a href="#" data-nav="home" onclick="return showHomePage()" data-fr="Accueil"
+                            data-en="Home">الرئيسية</a>
+                        <a href="#" data-nav="services" onclick="return showServicesPage()" data-fr="Offres de services"
+                            data-en="Service offers">عروض الخدمات</a>
+                        <a href="#" data-nav="stage" onclick="return showStagePage()" data-fr="Offres de stage"
+                            data-en="Internship offers">عروض Stage</a>
+                        <a href="#available" onclick="return goAvailable()" data-fr="Disponibles"
+                            data-en="Available">واجدين يخدمو</a>
+                        <a href="#" data-nav="how" onclick="return showHowPage()" data-fr="Comment ça marche ?"
+                            data-en="How it works?">كيفاش كيخدم؟</a>
+                        <a href="#" onclick="showCVPage()" data-fr="Créer un CV gratuit" data-en="Free CV builder">صاوب
+                            CV فابور</a>
+                        <a href="https://wa.me/212786390922?text=بغيت+نحط+إعلان+خدمة" target="_blank" rel="noopener"
+                            data-fr="+ Déposer une annonce" data-en="+ Post a listing">+ حط إعلانك</a>
                     </div>
                 </div>
             </div>
@@ -150,36 +194,54 @@
         <header class="hero">
             <div class="hero-overlay">
                 <div class="hero-content">
-                    <div class="hero-badge" data-fr="🚀 La plateforme locale n°1 des métiers et de l'artisanat à Belfaa" data-en="🚀 The #1 local platform for trades and crafts in Belfaa">🚀 المنصة المحلية الأولى لجميع الحرف والمهن ببلفاع</div>
-                    <h1 data-fr="Trouve ton emploi ou ton stage à <span>Belfaa</span>" data-en="Find your job or internship in <span>Belfaa</span>">لقى خدمتك ولا سْطاجك فـ <span>بلفاع</span></h1>
-                    <p data-fr="Agriculture, mécanique, menuiserie, coiffure, cafés et stations de conditionnement... tout au même endroit, contact direct par WhatsApp et sans intermédiaire." data-en="Agriculture, mechanics, carpentry, barbershops, cafés and packing stations... all in one place, direct contact via WhatsApp, no middlemen.">فلاحة، ميكانيك، نجارة، حلاقة، مقاهي ومحطات التلفيف... كلشي مجموع فبلاصة وحدة وبتواصل مباشر عبر واتساب وبلا وساطة.</p>
+                    <div class="hero-badge" data-fr="🚀 La plateforme locale n°1 des métiers et de l'artisanat à Belfaa"
+                        data-en="🚀 The #1 local platform for trades and crafts in Belfaa">🚀 المنصة المحلية الأولى
+                        لجميع الحرف والمهن ببلفاع</div>
+                    <h1 data-fr="Trouve ton emploi ou ton stage à <span>Belfaa</span>"
+                        data-en="Find your job or internship in <span>Belfaa</span>">لقى خدمتك ولا سْطاجك فـ
+                        <span>بلفاع</span>
+                    </h1>
+                    <p data-fr="Agriculture, mécanique, menuiserie, coiffure, cafés et stations de conditionnement... tout au même endroit, contact direct par WhatsApp et sans intermédiaire."
+                        data-en="Agriculture, mechanics, carpentry, barbershops, cafés and packing stations... all in one place, direct contact via WhatsApp, no middlemen.">
+                        فلاحة، ميكانيك، نجارة، حلاقة، مقاهي ومحطات التلفيف... كلشي مجموع فبلاصة وحدة وبتواصل مباشر عبر
+                        واتساب وبلا وساطة.</p>
 
                     <div class="search-box">
-                        <input type="text" id="searchInput" oninput="searchJobs()" placeholder="قلب بالحرفة: (ميكانيك، نجارة، حلاقة، فلاحة، سرباي...)" data-ph-fr="Chercher un métier : (mécanique, menuiserie, coiffure, agriculture...)" data-ph-en="Search a trade: (mechanics, carpentry, barber, farming...)">
-                        <button class="search-btn" onclick="searchJobs()" data-fr="Rechercher 🔍" data-en="Search 🔍">بحث 🔍</button>
+                        <input type="text" id="searchInput" oninput="searchJobs()"
+                            placeholder="قلب بالحرفة: (ميكانيك، نجارة، حلاقة، فلاحة، سرباي...)"
+                            data-ph-fr="Chercher un métier : (mécanique, menuiserie, coiffure, agriculture...)"
+                            data-ph-en="Search a trade: (mechanics, carpentry, barber, farming...)">
+                        <button class="search-btn" onclick="searchJobs()" data-fr="Rechercher 🔍"
+                            data-en="Search 🔍">بحث 🔍</button>
                     </div>
 
                     <div class="hero-cta">
                         <button class="cta-btn cta-primary" onclick="showServicesPage()">
-                            💼 <span data-fr="Voir les offres de services" data-en="See service offers">شوف عروض الخدمات</span>
+                            💼 <span data-fr="Voir les offres de services" data-en="See service offers">شوف عروض
+                                الخدمات</span>
                         </button>
                         <button class="cta-btn cta-ghost" onclick="showStagePage()">
-                            🎓 <span data-fr="Voir les offres de stage" data-en="See internship offers">شوف عروض Stage</span>
+                            🎓 <span data-fr="Voir les offres de stage" data-en="See internship offers">شوف عروض
+                                Stage</span>
                         </button>
                     </div>
 
                     <div class="stats-bar">
                         <div class="stat-box">
                             <strong data-fr="Trouve ton emploi" data-en="Find your job"> قلب على خدمتك</strong>
-                            <span data-fr="Des offres fiables, sans intermédiaire" data-en="Verified jobs, no middlemen">خدمة مضمونة بلا سماسرية</span>
+                            <span data-fr="Des offres fiables, sans intermédiaire"
+                                data-en="Verified jobs, no middlemen">خدمة مضمونة بلا سماسرية</span>
                         </div>
                         <div class="stat-box">
                             <strong data-fr="+ CV gratuit" data-en="+ Free CV">+ CV فابور</strong>
-                            <span data-fr="Crée ton CV en 1 minute" data-en="Build your CV in a minute">صاوب الـ CV ديالك فدقيقة</span>
+                            <span data-fr="Crée ton CV en 1 minute" data-en="Build your CV in a minute">صاوب الـ CV
+                                ديالك فدقيقة</span>
                         </div>
                         <div class="stat-box">
-                            <strong data-fr="Services dans tous les domaines" data-en="Services in all fields"> خدمات في جميع المجالات</strong>
-                            <span data-fr="100% gratuit pour les jeunes" data-en="100% free for youth">مجاني 100% للشباب  </span>
+                            <strong data-fr="Services dans tous les domaines" data-en="Services in all fields"> خدمات في
+                                جميع المجالات</strong>
+                            <span data-fr="100% gratuit pour les jeunes" data-en="100% free for youth">مجاني 100% للشباب
+                            </span>
                         </div>
                     </div>
 
@@ -191,18 +253,29 @@
         <main>
             <section class="section-container" id="jobs">
                 <div class="section-header">
-                    <h2 data-fr="Dernières offres d'emploi et de stage" data-en="Latest jobs and internships">أحدث فرص الشغل والتدريب (Stages)</h2>
-                    <p data-fr="Offres variées en artisanat, agriculture et services à Belfaa et alentours" data-en="Varied offers in crafts, agriculture and services in Belfaa and nearby">عروض متنوعة فـ الحرف، الفلاحة، والخدمات بمركز بلفاع والنواحي</p>
+                    <h2 data-fr="Dernières offres d'emploi et de stage" data-en="Latest jobs and internships">أحدث فرص
+                        الشغل والتدريب (Stages)</h2>
+                    <p data-fr="Offres variées en artisanat, agriculture et services à Belfaa et alentours"
+                        data-en="Varied offers in crafts, agriculture and services in Belfaa and nearby">عروض متنوعة فـ
+                        الحرف، الفلاحة، والخدمات بمركز بلفاع والنواحي</p>
                 </div>
 
                 <div class="filters-bar">
                     <div class="filters-container">
-                        <button class="filter-btn active" onclick="filterJobs('all', this)" data-fr="Tout 📋" data-en="All 📋">الكل 📋</button>
-                        <button class="filter-btn" onclick="filterJobs('craft', this)" data-fr="Artisanat (mécano/menuiserie) 🔧" data-en="Trades (mechanic/carpentry) 🔧">حرف وصناعة (ميكانيك/نجارة) 🔧</button>
-                        <button class="filter-btn" onclick="filterJobs('service', this)" data-fr="Coiffure, cafés, commerce ✂️☕" data-en="Barber, cafés, shops ✂️☕">حلاقة ومقاهي وتجارة ✂️☕</button>
-                        <button class="filter-btn" onclick="filterJobs('agri', this)" data-fr="Agriculture et stations 🚜" data-en="Farming and stations 🚜">فلاحة وسطاسيونات 🚜</button>
+                        <button class="filter-btn active" onclick="filterJobs('all', this)" data-fr="Tout 📋"
+                            data-en="All 📋">الكل 📋</button>
+                        <button class="filter-btn" onclick="filterJobs('craft', this)"
+                            data-fr="Artisanat (mécano/menuiserie) 🔧" data-en="Trades (mechanic/carpentry) 🔧">حرف
+                            وصناعة (ميكانيك/نجارة) 🔧</button>
+                        <button class="filter-btn" onclick="filterJobs('service', this)"
+                            data-fr="Coiffure, cafés, commerce ✂️☕" data-en="Barber, cafés, shops ✂️☕">حلاقة ومقاهي
+                            وتجارة ✂️☕</button>
+                        <button class="filter-btn" onclick="filterJobs('agri', this)"
+                            data-fr="Agriculture et stations 🚜" data-en="Farming and stations 🚜">فلاحة وسطاسيونات
+                            🚜</button>
                     </div>
-                    <div class="results-counter" data-fr="Offres disponibles : <span id=&quot;jobCount&quot;>6</span>" data-en="Available offers: <span id=&quot;jobCount&quot;>6</span>">
+                    <div class="results-counter" data-fr="Offres disponibles : <span id=&quot;jobCount&quot;>6</span>"
+                        data-en="Available offers: <span id=&quot;jobCount&quot;>6</span>">
                         العروض المتوفرة: <span id="jobCount">6</span>
                     </div>
                 </div>
@@ -211,229 +284,386 @@
 
                     <article class="job-card" data-category="craft">
                         <div class="card-image img-mechanic">
-                            <span class="job-tag tag-craft" data-fr="Mécanique auto" data-en="Auto mechanics">ميكانيك السيارات</span>
+                            <span class="job-tag tag-craft" data-fr="Mécanique auto" data-en="Auto mechanics">ميكانيك
+                                السيارات</span>
                             <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="job-title" data-fr="Recherche assistant mécanicien (apprenti/stage)" data-en="Mechanic helper wanted (apprentice/intern)">مطلوب مساعد ميكانيكي (أبرونتي / سطاج)</h3>
-                            <p class="job-location" data-fr="📍 Garage mécanique - Route nationale, Belfaa" data-en="📍 Mechanics garage - National road, Belfaa">📍 كراج الميكانيك - الطريق الوطنية بلفاع</p>
+                            <h3 class="job-title" data-fr="Recherche assistant mécanicien (apprenti/stage)"
+                                data-en="Mechanic helper wanted (apprentice/intern)">مطلوب مساعد ميكانيكي (أبرونتي /
+                                سطاج)</h3>
+                            <p class="job-location" data-fr="📍 Garage mécanique - Route nationale, Belfaa"
+                                data-en="📍 Mechanics garage - National road, Belfaa">📍 كراج الميكانيك - الطريق الوطنية
+                                بلفاع</p>
                             <div class="job-details">
-                                <div data-fr="⏱️ <strong>Horaire :</strong> 8h30 à 18h30" data-en="⏱️ <strong>Hours:</strong> 8:30 AM to 6:30 PM">⏱️ <strong>التوقيت:</strong> من 8:30 الصباح لـ 6:30 العشية</div>
-                                <div data-fr="💰 <strong>Rémunération :</strong> indemnité hebdomadaire + apprentissage" data-en="💰 <strong>Pay:</strong> weekly allowance + learning the trade">💰 <strong>الخلصة:</strong> تعويض أسبوعي + تعلم الحرفة</div>
-                                <div data-fr="🛠️ <strong>Domaine :</strong> réparation voitures et pick-up" data-en="🛠️ <strong>Field:</strong> car and pickup repair">🛠️ <strong>المجال:</strong> إصلاح السيارات والبيكوب</div>
-                                <div data-fr="👤 <strong>Profil :</strong> jeune sérieux qui veut apprendre le métier" data-en="👤 <strong>Requirements:</strong> serious guy wanting to learn the craft">👤 <strong>الشروط:</strong> دري معقول وباغي يشد الصنعة بيديه</div>
+                                <div data-fr="⏱️ <strong>Horaire :</strong> 8h30 à 18h30"
+                                    data-en="⏱️ <strong>Hours:</strong> 8:30 AM to 6:30 PM">⏱️ <strong>التوقيت:</strong>
+                                    من 8:30 الصباح لـ 6:30 العشية</div>
+                                <div data-fr="💰 <strong>Rémunération :</strong> indemnité hebdomadaire + apprentissage"
+                                    data-en="💰 <strong>Pay:</strong> weekly allowance + learning the trade">💰
+                                    <strong>الخلصة:</strong> تعويض أسبوعي + تعلم الحرفة
+                                </div>
+                                <div data-fr="🛠️ <strong>Domaine :</strong> réparation voitures et pick-up"
+                                    data-en="🛠️ <strong>Field:</strong> car and pickup repair">🛠️
+                                    <strong>المجال:</strong> إصلاح السيارات والبيكوب
+                                </div>
+                                <div data-fr="👤 <strong>Profil :</strong> jeune sérieux qui veut apprendre le métier"
+                                    data-en="👤 <strong>Requirements:</strong> serious guy wanting to learn the craft">
+                                    👤 <strong>الشروط:</strong> دري معقول وباغي يشد الصنعة بيديه</div>
                             </div>
-                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" data-fr="Contacter le maître 💬" data-en="Contact the master 💬">تواصل مع المعلم 💬</a>
+                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn"
+                                data-fr="Contacter le maître 💬" data-en="Contact the master 💬">تواصل مع المعلم 💬</a>
                         </div>
                     </article>
 
                     <article class="job-card" data-category="craft">
                         <div class="card-image img-carpentry">
-                            <span class="job-tag tag-craft" data-fr="Menuiserie &amp; aluminium" data-en="Carpentry &amp; aluminium">نجارة وألمنيوم</span>
+                            <span class="job-tag tag-craft" data-fr="Menuiserie &amp; aluminium"
+                                data-en="Carpentry &amp; aluminium">نجارة وألمنيوم</span>
                             <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="job-title" data-fr="Recherche menuisier ou apprenti bois &amp; aluminium" data-en="Carpenter or apprentice wanted (wood &amp; aluminium)">مطلوب صانع أو متعلم فـ نجارة الخشب والألمنيوم</h3>
-                            <p class="job-location" data-fr="📍 Atelier de menuiserie - Centre-ville, Belfaa" data-en="📍 Carpentry workshop - Town center, Belfaa">📍 ورشة النجارة - حي المركز بلفاع</p>
+                            <h3 class="job-title" data-fr="Recherche menuisier ou apprenti bois &amp; aluminium"
+                                data-en="Carpenter or apprentice wanted (wood &amp; aluminium)">مطلوب صانع أو متعلم فـ
+                                نجارة الخشب والألمنيوم</h3>
+                            <p class="job-location" data-fr="📍 Atelier de menuiserie - Centre-ville, Belfaa"
+                                data-en="📍 Carpentry workshop - Town center, Belfaa">📍 ورشة النجارة - حي المركز بلفاع
+                            </p>
                             <div class="job-details">
-                                <div data-fr="⏱️ <strong>Horaire :</strong> horaire artisan (vendredi libre)" data-en="⏱️ <strong>Hours:</strong> standard craft hours (Friday off)">⏱️ <strong>التوقيت:</strong> توقيت الحرفيين العادي (الجمعة عطلة)</div>
-                                <div data-fr="💰 <strong>Rémunération :</strong> 80 à 120 DH/jour (selon niveau)" data-en="💰 <strong>Pay:</strong> 80–120 MAD/day (based on skill)">💰 <strong>الخلصة:</strong> من 80 لـ 120 درهم فالنهار (حسب المعرفة)</div>
-                                <div data-fr="🪚 <strong>Domaine :</strong> découpe, assemblage, pose" data-en="🪚 <strong>Field:</strong> cutting, assembly, fitting">🪚 <strong>المجال:</strong> تفصيل، مونطاج وتركيب</div>
-                                <div data-fr="👤 <strong>Profil :</strong> sait tracer et manipuler le matériel" data-en="👤 <strong>Requirements:</strong> can measure and handle tools">👤 <strong>الشروط:</strong> كيعرف يعبر ويخدم بالماتريال</div>
+                                <div data-fr="⏱️ <strong>Horaire :</strong> horaire artisan (vendredi libre)"
+                                    data-en="⏱️ <strong>Hours:</strong> standard craft hours (Friday off)">⏱️
+                                    <strong>التوقيت:</strong> توقيت الحرفيين العادي (الجمعة عطلة)
+                                </div>
+                                <div data-fr="💰 <strong>Rémunération :</strong> 80 à 120 DH/jour (selon niveau)"
+                                    data-en="💰 <strong>Pay:</strong> 80–120 MAD/day (based on skill)">💰
+                                    <strong>الخلصة:</strong> من 80 لـ 120 درهم فالنهار (حسب المعرفة)
+                                </div>
+                                <div data-fr="🪚 <strong>Domaine :</strong> découpe, assemblage, pose"
+                                    data-en="🪚 <strong>Field:</strong> cutting, assembly, fitting">🪚
+                                    <strong>المجال:</strong> تفصيل، مونطاج وتركيب
+                                </div>
+                                <div data-fr="👤 <strong>Profil :</strong> sait tracer et manipuler le matériel"
+                                    data-en="👤 <strong>Requirements:</strong> can measure and handle tools">👤
+                                    <strong>الشروط:</strong> كيعرف يعبر ويخدم بالماتريال
+                                </div>
                             </div>
-                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" data-fr="Contacter le patron de l'atelier 💬" data-en="Contact the workshop owner 💬">تواصل مع مول الورشة 💬</a>
+                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn"
+                                data-fr="Contacter le patron de l'atelier 💬"
+                                data-en="Contact the workshop owner 💬">تواصل مع مول الورشة 💬</a>
                         </div>
                     </article>
 
                     <article class="job-card" data-category="service">
                         <div class="card-image img-barber">
-                            <span class="job-tag tag-service" data-fr="Coiffure homme" data-en="Men's barbering">حلاقة رجالية</span>
+                            <span class="job-tag tag-service" data-fr="Coiffure homme" data-en="Men's barbering">حلاقة
+                                رجالية</span>
                             <span class="date-badge" data-fr="Hier" data-en="Yesterday">أمس</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="job-title" data-fr="Recherche coiffeur (ou apprenti avec bases)" data-en="Barber wanted (or trainee with basics)">مطلوب حلاق شاب (أو متدرب عندو مبادئ)</h3>
-                            <p class="job-location" data-fr="📍 Salon moderne - Centre de Belfaa" data-en="📍 Modern salon - Belfaa center">📍 صالون عصري - وسط بلفاع</p>
+                            <h3 class="job-title" data-fr="Recherche coiffeur (ou apprenti avec bases)"
+                                data-en="Barber wanted (or trainee with basics)">مطلوب حلاق شاب (أو متدرب عندو مبادئ)
+                            </h3>
+                            <p class="job-location" data-fr="📍 Salon moderne - Centre de Belfaa"
+                                data-en="📍 Modern salon - Belfaa center">📍 صالون عصري - وسط بلفاع</p>
                             <div class="job-details">
-                                <div data-fr="⏱️ <strong>Horaire :</strong> 10h à 22h" data-en="⏱️ <strong>Hours:</strong> 10 AM to 10 PM">⏱️ <strong>التوقيت:</strong> من 10:00 الصباح لـ 10:00 الليل</div>
-                                <div data-fr="💰 <strong>Rémunération :</strong> pourcentage ou salaire mensuel" data-en="💰 <strong>Pay:</strong> commission or monthly salary">💰 <strong>النظام:</strong> النسبة (Pourcentage) أو خلصة شهرية</div>
-                                <div data-fr="✂️ <strong>Domaine :</strong> coiffure moderne et traditionnelle" data-en="✂️ <strong>Field:</strong> modern and traditional cuts">✂️ <strong>المجال:</strong> حلاقة عصرية وتقليدية</div>
-                                <div data-fr="👤 <strong>Profil :</strong> tenue soignée, bon contact client" data-en="👤 <strong>Requirements:</strong> neat look, good client relations">👤 <strong>الشروط:</strong> الهندام النقي وحسن التعامل مع الكليان</div>
+                                <div data-fr="⏱️ <strong>Horaire :</strong> 10h à 22h"
+                                    data-en="⏱️ <strong>Hours:</strong> 10 AM to 10 PM">⏱️ <strong>التوقيت:</strong> من
+                                    10:00 الصباح لـ 10:00 الليل</div>
+                                <div data-fr="💰 <strong>Rémunération :</strong> pourcentage ou salaire mensuel"
+                                    data-en="💰 <strong>Pay:</strong> commission or monthly salary">💰
+                                    <strong>النظام:</strong> النسبة (Pourcentage) أو خلصة شهرية
+                                </div>
+                                <div data-fr="✂️ <strong>Domaine :</strong> coiffure moderne et traditionnelle"
+                                    data-en="✂️ <strong>Field:</strong> modern and traditional cuts">✂️
+                                    <strong>المجال:</strong> حلاقة عصرية وتقليدية
+                                </div>
+                                <div data-fr="👤 <strong>Profil :</strong> tenue soignée, bon contact client"
+                                    data-en="👤 <strong>Requirements:</strong> neat look, good client relations">👤
+                                    <strong>الشروط:</strong> الهندام النقي وحسن التعامل مع الكليان
+                                </div>
                             </div>
-                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" data-fr="Contacter le patron du salon 💬" data-en="Contact the salon owner 💬">تواصل مع مول الصالون 💬</a>
+                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn"
+                                data-fr="Contacter le patron du salon 💬" data-en="Contact the salon owner 💬">تواصل مع
+                                مول الصالون 💬</a>
                         </div>
                     </article>
 
                     <article class="job-card" data-category="agri">
                         <div class="card-image img-agri">
-                            <span class="job-tag tag-agri" data-fr="Agriculture &amp; fermes" data-en="Farming &amp; estates">فلاحة وضيعات</span>
+                            <span class="job-tag tag-agri" data-fr="Agriculture &amp; fermes"
+                                data-en="Farming &amp; estates">فلاحة وضيعات</span>
                             <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="job-title" data-fr="Recherche technicien ou stagiaire en irrigation" data-en="Irrigation technician or intern wanted">مطلوب تقني أو سطاجيير فالري (Irrigation)</h3>
-                            <p class="job-location" data-fr="📍 Ferme - Commune d'Inchaden" data-en="📍 Farm - Inchaden commune">📍 ضيعة فلاحية - جماعة إنشادن</p>
+                            <h3 class="job-title" data-fr="Recherche technicien ou stagiaire en irrigation"
+                                data-en="Irrigation technician or intern wanted">مطلوب تقني أو سطاجيير فالري
+                                (Irrigation)</h3>
+                            <p class="job-location" data-fr="📍 Ferme - Commune d'Inchaden"
+                                data-en="📍 Farm - Inchaden commune">📍 ضيعة فلاحية - جماعة إنشادن</p>
                             <div class="job-details">
-                                <div data-fr="⏱️ <strong>Horaire :</strong> 7h30 à 15h30" data-en="⏱️ <strong>Hours:</strong> 7:30 AM to 3:30 PM">⏱️ <strong>التوقيت:</strong> من 7:30 الصباح لـ 3:30 العشية</div>
-                                <div data-fr="💰 <strong>Rémunération :</strong> + possibilité d'embauche" data-en="💰 <strong>Pay:</strong> + possible permanent contract">💰 <strong>الخلصة:</strong>+ إمكانية الترسيم</div>
-                                <div data-fr="🚌 <strong>Transport :</strong> fourni depuis Belfaa" data-en="🚌 <strong>Transport:</strong> provided from Belfaa">🚌 <strong>النقل:</strong> متوفر من مركز بلفاع</div>
-                                <div data-fr="👤 <strong>Profil :</strong> maîtrise goutte-à-goutte et fertilisation" data-en="👤 <strong>Requirements:</strong> knows drip irrigation and fertilizing">👤 <strong>الشروط:</strong> فاهم فـالسقي بالتنقيط والتسميد</div>
+                                <div data-fr="⏱️ <strong>Horaire :</strong> 7h30 à 15h30"
+                                    data-en="⏱️ <strong>Hours:</strong> 7:30 AM to 3:30 PM">⏱️ <strong>التوقيت:</strong>
+                                    من 7:30 الصباح لـ 3:30 العشية</div>
+                                <div data-fr="💰 <strong>Rémunération :</strong> + possibilité d'embauche"
+                                    data-en="💰 <strong>Pay:</strong> + possible permanent contract">💰
+                                    <strong>الخلصة:</strong>+ إمكانية الترسيم
+                                </div>
+                                <div data-fr="🚌 <strong>Transport :</strong> fourni depuis Belfaa"
+                                    data-en="🚌 <strong>Transport:</strong> provided from Belfaa">🚌
+                                    <strong>النقل:</strong> متوفر من مركز بلفاع
+                                </div>
+                                <div data-fr="👤 <strong>Profil :</strong> maîtrise goutte-à-goutte et fertilisation"
+                                    data-en="👤 <strong>Requirements:</strong> knows drip irrigation and fertilizing">👤
+                                    <strong>الشروط:</strong> فاهم فـالسقي بالتنقيط والتسميد
+                                </div>
                             </div>
-                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" data-fr="Contacter le responsable de la ferme 💬" data-en="Contact the farm manager 💬">تواصل مع مسؤول الضيعة 💬</a>
+                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn"
+                                data-fr="Contacter le responsable de la ferme 💬"
+                                data-en="Contact the farm manager 💬">تواصل مع مسؤول الضيعة 💬</a>
                         </div>
                     </article>
 
                     <article class="job-card" data-category="service">
                         <div class="card-image img-cafe">
-                            <span class="job-tag tag-service" data-fr="Cafés &amp; snacks" data-en="Cafés &amp; snack bars">مقاهي ومطاعم</span>
+                            <span class="job-tag tag-service" data-fr="Cafés &amp; snacks"
+                                data-en="Cafés &amp; snack bars">مقاهي ومطاعم</span>
                             <span class="date-badge" data-fr="Il y a 2 jours" data-en="2 days ago">منذ يومين</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="job-title" data-fr="Recherche serveur et aide-snack" data-en="Waiter and snack helper wanted">مطلوب سرباي (Serveur) ومساعد فـ سناك</h3>
-                            <p class="job-location" data-fr="📍 Café et snack - Centre commercial, Belfaa" data-en="📍 Café and snack - Commercial center, Belfaa">📍 مقهى وسناك - المركز التجاري بلفاع</p>
+                            <h3 class="job-title" data-fr="Recherche serveur et aide-snack"
+                                data-en="Waiter and snack helper wanted">مطلوب سرباي (Serveur) ومساعد فـ سناك</h3>
+                            <p class="job-location" data-fr="📍 Café et snack - Centre commercial, Belfaa"
+                                data-en="📍 Café and snack - Commercial center, Belfaa">📍 مقهى وسناك - المركز التجاري
+                                بلفاع</p>
                             <div class="job-details">
-                                <div data-fr="⏱️ <strong>Horaire :</strong> équipes d'après-midi (15h à 23h)" data-en="⏱️ <strong>Shift:</strong> afternoon (3 PM to 11 PM)">⏱️ <strong>التوقيت:</strong> شفت العشية (من 3:00 لـ 11:00 الليل)</div>
-                                <div data-fr="💰 <strong>Rémunération :</strong> 75 DH/jour + repas" data-en="💰 <strong>Pay:</strong> 75 MAD/day + meals">💰 <strong>الخلصة:</strong> 75 درهم فالنهار + الماكلة</div>
-                                <div data-fr="☕ <strong>Domaine :</strong> prise de commandes et service clients" data-en="☕ <strong>Field:</strong> taking orders and serving customers">☕ <strong>المجال:</strong> تقديم الطلبات وخدمة الزبناء</div>
-                                <div data-fr="👤 <strong>Profil :</strong> rapide, actif et respectueux" data-en="👤 <strong>Requirements:</strong> quick, active and respectful">👤 <strong>الشروط:</strong> خفة اليد، النشاط، والاحترام</div>
+                                <div data-fr="⏱️ <strong>Horaire :</strong> équipes d'après-midi (15h à 23h)"
+                                    data-en="⏱️ <strong>Shift:</strong> afternoon (3 PM to 11 PM)">⏱️
+                                    <strong>التوقيت:</strong> شفت العشية (من 3:00 لـ 11:00 الليل)
+                                </div>
+                                <div data-fr="💰 <strong>Rémunération :</strong> 75 DH/jour + repas"
+                                    data-en="💰 <strong>Pay:</strong> 75 MAD/day + meals">💰 <strong>الخلصة:</strong> 75
+                                    درهم فالنهار + الماكلة</div>
+                                <div data-fr="☕ <strong>Domaine :</strong> prise de commandes et service clients"
+                                    data-en="☕ <strong>Field:</strong> taking orders and serving customers">☕
+                                    <strong>المجال:</strong> تقديم الطلبات وخدمة الزبناء
+                                </div>
+                                <div data-fr="👤 <strong>Profil :</strong> rapide, actif et respectueux"
+                                    data-en="👤 <strong>Requirements:</strong> quick, active and respectful">👤
+                                    <strong>الشروط:</strong> خفة اليد، النشاط، والاحترام
+                                </div>
                             </div>
-                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" data-fr="Contacter le patron du snack 💬" data-en="Contact the snack owner 💬">تواصل مع مول السناك 💬</a>
+                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn"
+                                data-fr="Contacter le patron du snack 💬" data-en="Contact the snack owner 💬">تواصل مع
+                                مول السناك 💬</a>
                         </div>
                     </article>
 
                     <article class="job-card" data-category="agri">
                         <div class="card-image img-station">
-                            <span class="job-tag tag-agri" data-fr="Station de conditionnement" data-en="Packing station">محطة تلفيف</span>
+                            <span class="job-tag tag-agri" data-fr="Station de conditionnement"
+                                data-en="Packing station">محطة تلفيف</span>
                             <span class="date-badge" data-fr="Il y a 3 jours" data-en="3 days ago">منذ 3 أيام</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="job-title" data-fr="Recherche pointeur pour enregistrer les marchandises" data-en="Pointer wanted to record goods">مطلوب بوانتور (Pointeur) لتسجيل السلعة</h3>
-                            <p class="job-location" data-fr="📍 Station de conditionnement - Route de Massa" data-en="📍 Packing station - Massa road">📍 سطاسيون التلفيف - طريق ماسة</p>
+                            <h3 class="job-title" data-fr="Recherche pointeur pour enregistrer les marchandises"
+                                data-en="Pointer wanted to record goods">مطلوب بوانتور (Pointeur) لتسجيل السلعة</h3>
+                            <p class="job-location" data-fr="📍 Station de conditionnement - Route de Massa"
+                                data-en="📍 Packing station - Massa road">📍 سطاسيون التلفيف - طريق ماسة</p>
                             <div class="job-details">
-                                <div data-fr="⏱️ <strong>Régime :</strong> équipes + heures sup" data-en="⏱️ <strong>Schedule:</strong> shifts + overtime">⏱️ <strong>النظام:</strong> توقيت البواكير + السوايع الإضافية</div>
-                                <div data-fr="💰 <strong>Rémunération :</strong> salaire + CNSS" data-en="💰 <strong>Pay:</strong> salary + social security">💰 <strong>الخلصة:</strong> السميگ + لاكنسس (CNSS)</div>
-                                <div data-fr="🚌 <strong>Transport :</strong> navette gratuite" data-en="🚌 <strong>Transport:</strong> free shuttle">🚌 <strong>النقل:</strong> الترونسبور فابور</div>
-                                <div data-fr="👤 <strong>Profil :</strong> lit, écrit et calcule bien" data-en="👤 <strong>Requirements:</strong> reads, writes and counts well">👤 <strong>الشروط:</strong> كيعرف يقرا ويكتب ويحساب مزيان</div>
+                                <div data-fr="⏱️ <strong>Régime :</strong> équipes + heures sup"
+                                    data-en="⏱️ <strong>Schedule:</strong> shifts + overtime">⏱️
+                                    <strong>النظام:</strong> توقيت البواكير + السوايع الإضافية
+                                </div>
+                                <div data-fr="💰 <strong>Rémunération :</strong> salaire + CNSS"
+                                    data-en="💰 <strong>Pay:</strong> salary + social security">💰
+                                    <strong>الخلصة:</strong> السميگ + لاكنسس (CNSS)
+                                </div>
+                                <div data-fr="🚌 <strong>Transport :</strong> navette gratuite"
+                                    data-en="🚌 <strong>Transport:</strong> free shuttle">🚌 <strong>النقل:</strong>
+                                    الترونسبور فابور</div>
+                                <div data-fr="👤 <strong>Profil :</strong> lit, écrit et calcule bien"
+                                    data-en="👤 <strong>Requirements:</strong> reads, writes and counts well">👤
+                                    <strong>الشروط:</strong> كيعرف يقرا ويكتب ويحساب مزيان
+                                </div>
                             </div>
-                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn" data-fr="Contacter la station 💬" data-en="Contact the station 💬">تواصل مع السطاسيون 💬</a>
+                            <a href="https://wa.me/212600000000" target="_blank" class="whatsapp-btn"
+                                data-fr="Contacter la station 💬" data-en="Contact the station 💬">تواصل مع السطاسيون
+                                💬</a>
                         </div>
                     </article>
 
                 </div>
 
                 <div id="noResults" class="no-results" style="display: none;">
-                    <h3 data-fr="😕 Aucune annonce avec ce mot" data-en="😕 No listing with this word">😕 ما لقينا حتى إعلان بهاد الكلمة</h3>
-                    <p data-fr="Essaie d'autres mots : mécanique, menuiserie, coiffure, agriculture, serveur..." data-en="Try other words: mechanics, carpentry, barber, farming, waiter...">جرب تقلب بكلمات أخرى بحال: ميكانيك، نجارة، حلاقة، فلاحة، سرباي...</p>
+                    <h3 data-fr="😕 Aucune annonce avec ce mot" data-en="😕 No listing with this word">😕 ما لقينا حتى
+                        إعلان بهاد الكلمة</h3>
+                    <p data-fr="Essaie d'autres mots : mécanique, menuiserie, coiffure, agriculture, serveur..."
+                        data-en="Try other words: mechanics, carpentry, barber, farming, waiter...">جرب تقلب بكلمات أخرى
+                        بحال: ميكانيك، نجارة، حلاقة، فلاحة، سرباي...</p>
                 </div>
             </section>
 
             <!-- ================= قسم جديــد: حرفيين وشباب واجدين يخدمو ================= -->
             <section class="section-container" id="available">
                 <div class="section-header">
-                    <h2 data-fr="Artisans et jeunes prêts à travailler" data-en="Artisans and youth ready to work">حرفيين وشباب واجدين يخدمو</h2>
-                    <p data-fr="Des jeunes de Belfaa et alentours qui cherchent du travail ou une ferme : contacte-les directement sur WhatsApp." data-en="Young people from Belfaa and nearby looking for work or a farm: contact them directly on WhatsApp.">شباب من بلفاع والنواحي كيقلبو على خدمة ولا ضيعة: تواصل معاهم نيشان فـ واتساب.</p>
+                    <h2 data-fr="Artisans et jeunes prêts à travailler" data-en="Artisans and youth ready to work">
+                        حرفيين وشباب واجدين يخدمو</h2>
+                    <p data-fr="Des jeunes de Belfaa et alentours qui cherchent du travail ou une ferme : contacte-les directement sur WhatsApp."
+                        data-en="Young people from Belfaa and nearby looking for work or a farm: contact them directly on WhatsApp.">
+                        شباب من بلفاع والنواحي كيقلبو على خدمة ولا ضيعة: تواصل معاهم نيشان فـ واتساب.</p>
                 </div>
 
                 <div class="filters-bar">
                     <div class="filters-container">
-                        <button class="filter-btn active" onclick="filterAvailable('all', this)" data-fr="Tout 👥" data-en="All 👥">الكل 👥</button>
-                        <button class="filter-btn" onclick="filterAvailable('craft', this)" data-fr="Artisanat 🔧" data-en="Trades 🔧">حرف وصناعة 🔧</button>
-                        <button class="filter-btn" onclick="filterAvailable('agri', this)" data-fr="Agriculture &amp; permis 🚜" data-en="Farming &amp; driving 🚜">فلاحة وسواقة 🚜</button>
-                        <button class="filter-btn" onclick="filterAvailable('service', this)" data-fr="Services ✂️☕" data-en="Services ✂️☕">خدمات ✂️☕</button>
+                        <button class="filter-btn active" onclick="filterAvailable('all', this)" data-fr="Tout 👥"
+                            data-en="All 👥">الكل 👥</button>
+                        <button class="filter-btn" onclick="filterAvailable('craft', this)" data-fr="Artisanat 🔧"
+                            data-en="Trades 🔧">حرف وصناعة 🔧</button>
+                        <button class="filter-btn" onclick="filterAvailable('agri', this)"
+                            data-fr="Agriculture &amp; permis 🚜" data-en="Farming &amp; driving 🚜">فلاحة وسواقة
+                            🚜</button>
+                        <button class="filter-btn" onclick="filterAvailable('service', this)" data-fr="Services ✂️☕"
+                            data-en="Services ✂️☕">خدمات ✂️☕</button>
                     </div>
-                    <div class="results-counter" data-fr="Disponibles : <span id=&quot;availCount&quot;>6</span>" data-en="Available: <span id=&quot;availCount&quot;>6</span>">واجدين يخدمو: <span id="availCount">6</span></div>
+                    <div class="results-counter" data-fr="Disponibles : <span id=&quot;availCount&quot;>6</span>"
+                        data-en="Available: <span id=&quot;availCount&quot;>6</span>">واجدين يخدمو: <span
+                            id="availCount">6</span></div>
                 </div>
 
                 <div class="people-grid" id="availableGrid">
 
                     <article class="person-card" data-category="agri">
-                        <div class="avatar av-1">ر</div>
+                        <div class="avatar av-1"><img src="rachid.jpg" alt="رشيد"
+                                style="width:100%;height:100%;object-fit:cover;border-radius:50%"></div>
                         <div class="person-body">
-                            <h3 class="person-name" data-fr="Rachid, 22 ans" data-en="Rachid, 22 years old">رشيد، 22 عام</h3>
+                            <h3 class="person-name" data-fr="Rachid, 22 ans" data-en="Rachid, 22 years old">رشيد، 22 عام
+                            </h3>
                             <p class="person-loc" data-fr="📍 Belfaa" data-en="📍 Belfaa">📍 بلفاع</p>
-                            <p class="person-note" data-fr="Sait souder et faire de la mécanique — disponible dès demain" data-en="Knows welding and mechanics — available from tomorrow">كنعرف للسودور والميكانيك — واجد نخدم من غدا</p>
+                            <p class="person-note"
+                                data-fr="Sait souder et faire de la mécanique — disponible dès demain"
+                                data-en="Knows welding and mechanics — available from tomorrow">كنعرف للسودور والميكانيك
+                                — واجد نخدم من غدا</p>
                             <div class="person-tags">
                                 <span class="p-tag">سودور</span><span class="p-tag">ميكانيك</span>
-                                <span class="p-tag ok" data-fr="Disponible dès demain" data-en="Available from tomorrow">واجد من غدا</span>
+                                <span class="p-tag ok" data-fr="Disponible dès demain"
+                                    data-en="Available from tomorrow">واجد من غدا</span>
                             </div>
-                            <a href="https://wa.me/212600000000?text=سلام+رشيد،+شفت+البروفيل+ديالك+فـ+خدمات+سوس" target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬" data-en="Contact 💬">تواصل معاه 💬</a>
+                            <a href="https://wa.me/212600000000?text=سلام+رشيد،+شفت+البروفيل+ديالك+فـ+خدمات+سوس"
+                                target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬"
+                                data-en="Contact 💬">تواصل معاه 💬</a>
                         </div>
                     </article>
 
                     <article class="person-card" data-category="agri">
-                        <div class="avatar av-2">ل</div>
+                         <div class="avatar av-1"><img src="lahcen.jpg" alt="لحسن"></div>
                         <div class="person-body">
-                            <h3 class="person-name" data-fr="Lahcen — Inchaden" data-en="Lahcen — Inchaden">لحسن — إنشادن</h3>
+                            <h3 class="person-name" data-fr="Lahcen — Inchaden" data-en="Lahcen — Inchaden">لحسن —
+                                إنشادن</h3>
                             <p class="person-loc" data-fr="📍 Inchaden" data-en="📍 Inchaden">📍 إنشادن</p>
-                            <p class="person-note" data-fr="Chauffeur de tracteur avec permis B — cherche une ferme" data-en="Tractor driver with a B licence — looking for a farm">سائق تراكتور ورخصة B — كيبحث على ضيعة</p>
+                            <p class="person-note" data-fr="Chauffeur de tracteur avec permis B — cherche une ferme"
+                                data-en="Tractor driver with a B licence — looking for a farm">سائق تراكتور ورخصة B —
+                                كيبحث على ضيعة</p>
                             <div class="person-tags">
                                 <span class="p-tag">تراكتور</span><span class="p-tag">رخصة B</span>
-                                <span class="p-tag ok" data-fr="Prêt à déménager" data-en="Ready to move">واجد للتنقل</span>
+                                <span class="p-tag ok" data-fr="Prêt à déménager" data-en="Ready to move">واجد
+                                    للتنقل</span>
                             </div>
-                            <a href="https://wa.me/212600000000?text=سلام+لحسن،+بغيت+نهضر+معاك+على+الضيعة" target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬" data-en="Contact 💬">تواصل معاه 💬</a>
+                            <a href="https://wa.me/212600000000?text=سلام+لحسن،+بغيت+نهضر+معاك+على+الضيعة"
+                                target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬"
+                                data-en="Contact 💬">تواصل معاه 💬</a>
                         </div>
                     </article>
 
                     <article class="person-card" data-category="craft">
-                        <div class="avatar av-3">ي</div>
+                        <div class="avatar av-1"><img src="younes.jpg" alt="يونس"></div>
                         <div class="person-body">
-                            <h3 class="person-name" data-fr="Younes, 19 ans" data-en="Younes, 19 years old">يونس، 19 عام</h3>
-                            <p class="person-loc" data-fr="📍 Belfaa centre" data-en="📍 Belfaa centre">📍 بلفاع المركز</p>
-                            <p class="person-note" data-fr="Apprenti menuisier (bois &amp; aluminium) — cherche un atelier" data-en="Apprentice carpenter (wood &amp; aluminium) — looking for a workshop">متعلم نجارة (خشب وألمنيوم) — كيقلب على ورشة</p>
+                            <h3 class="person-name" data-fr="Younes, 19 ans" data-en="Younes, 19 years old">يونس، 19 عام
+                            </h3>
+                            <p class="person-loc" data-fr="📍 Belfaa centre" data-en="📍 Belfaa centre">📍 بلفاع المركز
+                            </p>
+                            <p class="person-note"
+                                data-fr="Apprenti menuisier (bois &amp; aluminium) — cherche un atelier"
+                                data-en="Apprentice carpenter (wood &amp; aluminium) — looking for a workshop">متعلم
+                                نجارة (خشب وألمنيوم) — كيقلب على ورشة</p>
                             <div class="person-tags">
                                 <span class="p-tag">نجارة</span><span class="p-tag">ألمنيوم</span>
-                                <span class="p-tag ok" data-fr="Débutant motivé" data-en="Motivated beginner">مبتدئ متحمس</span>
+                                <span class="p-tag ok" data-fr="Débutant motivé" data-en="Motivated beginner">مبتدئ
+                                    متحمس</span>
                             </div>
-                            <a href="https://wa.me/212600000000?text=سلام+يونس،+بغيت+نهضر+معاك" target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬" data-en="Contact 💬">تواصل معاه 💬</a>
+                            <a href="https://wa.me/212600000000?text=سلام+يونس،+بغيت+نهضر+معاك" target="_blank"
+                                rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬"
+                                data-en="Contact 💬">تواصل معاه 💬</a>
                         </div>
                     </article>
 
                     <article class="person-card" data-category="service">
-                        <div class="avatar av-4">س</div>
+                         <div class="avatar av-1"><img src="said.jpg" alt="سعيد"></div>
                         <div class="person-body">
-                            <h3 class="person-name" data-fr="Said, 25 ans" data-en="Said, 25 years old">سعيد، 25 عام</h3>
+                            <h3 class="person-name" data-fr="Said, 25 ans" data-en="Said, 25 years old">سعيد، 25 عام
+                            </h3>
                             <p class="person-loc" data-fr="📍 Belfaa" data-en="📍 Belfaa">📍 بلفاع</p>
-                            <p class="person-note" data-fr="Serveur / snack, 2 ans d'expérience — disponible le soir" data-en="Waiter / snack, 2 years experience — available evenings">سرباي / سناك، عندي عامين تجربة — واجد فالعشية</p>
+                            <p class="person-note" data-fr="Serveur / snack, 2 ans d'expérience — disponible le soir"
+                                data-en="Waiter / snack, 2 years experience — available evenings">سرباي / سناك، عندي
+                                عامين تجربة — واجد فالعشية</p>
                             <div class="person-tags">
                                 <span class="p-tag">سرباي</span><span class="p-tag">سناك</span>
-                                <span class="p-tag ok" data-fr="Shifts du soir" data-en="Evening shifts">شفت العشية</span>
+                                <span class="p-tag ok" data-fr="Shifts du soir" data-en="Evening shifts">شفت
+                                    العشية</span>
                             </div>
-                            <a href="https://wa.me/212600000000?text=سلام+سعيد،+بغيت+نهضر+معاك" target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬" data-en="Contact 💬">تواصل معاه 💬</a>
+                            <a href="https://wa.me/212600000000?text=سلام+سعيد،+بغيت+نهضر+معاك" target="_blank"
+                                rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬"
+                                data-en="Contact 💬">تواصل معاه 💬</a>
                         </div>
                     </article>
 
                     <article class="person-card" data-category="agri">
-                        <div class="avatar av-5">ب</div>
+                         <div class="avatar av-1"><img src="brahim.jpg" alt="براهيم"></div>
                         <div class="person-body">
-                            <h3 class="person-name" data-fr="Brahim, 34 ans" data-en="Brahim, 34 years old">براهيم، 34 عام</h3>
+                            <h3 class="person-name" data-fr="Brahim, 34 ans" data-en="Brahim, 34 years old">براهيم، 34
+                                عام</h3>
                             <p class="person-loc" data-fr="📍 Massa" data-en="📍 Massa">📍 ماسة</p>
-                            <p class="person-note" data-fr="Irrigation goutte-à-goutte et fertilisation — 6 ans dans les fermes" data-en="Drip irrigation and fertilising — 6 years on farms">السقي بالتنقيط والتسميد — 6 سنين فالضيعات</p>
+                            <p class="person-note"
+                                data-fr="Irrigation goutte-à-goutte et fertilisation — 6 ans dans les fermes"
+                                data-en="Drip irrigation and fertilising — 6 years on farms">السقي بالتنقيط والتسميد — 6
+                                سنين فالضيعات</p>
                             <div class="person-tags">
                                 <span class="p-tag">سقي</span><span class="p-tag">تسميد</span>
-                                <span class="p-tag ok" data-fr="6 ans d'expérience" data-en="6 years experience">6 سنين تجربة</span>
+                                <span class="p-tag ok" data-fr="6 ans d'expérience" data-en="6 years experience">6 سنين
+                                    تجربة</span>
                             </div>
-                            <a href="https://wa.me/212600000000?text=سلام+براهيم،+بغيت+نهضر+معاك+على+الضيعة" target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬" data-en="Contact 💬">تواصل معاه 💬</a>
+                            <a href="https://wa.me/212600000000?text=سلام+براهيم،+بغيت+نهضر+معاك+على+الضيعة"
+                                target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬"
+                                data-en="Contact 💬">تواصل معاه 💬</a>
                         </div>
                     </article>
 
 
 
                     <article class="person-card" data-category="craft">
-                        <div class="avatar av-8">ك</div>
+                         <div class="avatar av-1"><img src="khadija.jpg" alt="خديجة"
                         <div class="person-body">
-                            <h3 class="person-name" data-fr="Khadija, 23 ans" data-en="Khadija, 23 years old">خديجة، 23 عام</h3>
+                            <h3 class="person-name" data-fr="Khadija, 23 ans" data-en="Khadija, 23 years old">خديجة، 23
+                                عام</h3>
                             <p class="person-loc" data-fr="📍 Belfaa" data-en="📍 Belfaa">📍 بلفاع</p>
-                            <p class="person-note" data-fr="Pointeuse / contrôle qualité, lit, écrit et calcule bien" data-en="Pointer / quality control, reads, writes and counts well">بوانتوز / مراقبة الجودة، كتعرف تقرا وتكتب وتحساب</p>
+                            <p class="person-note" data-fr="Pointeuse / contrôle qualité, lit, écrit et calcule bien"
+                                data-en="Pointer / quality control, reads, writes and counts well">بوانتوز / مراقبة
+                                الجودة، كتعرف تقرا وتكتب وتحساب</p>
                             <div class="person-tags">
                                 <span class="p-tag">بوانتاج</span><span class="p-tag">جودة</span>
-                                <span class="p-tag ok" data-fr="Disponible tout de suite" data-en="Available right away">واجدة دابا</span>
+                                <span class="p-tag ok" data-fr="Disponible tout de suite"
+                                    data-en="Available right away">واجدة دابا</span>
                             </div>
-                            <a href="https://wa.me/212600000000?text=سلام+خديجة،+بغيت+نهضر+معاك" target="_blank" rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬" data-en="Contact 💬">تواصل معاها 💬</a>
+                            <a href="https://wa.me/212600000000?text=سلام+خديجة،+بغيت+نهضر+معاك" target="_blank"
+                                rel="noopener" class="whatsapp-btn small" data-fr="Contacter 💬"
+                                data-en="Contact 💬">تواصل معاها 💬</a>
                         </div>
                     </article>
 
                 </div>
 
                 <div id="availNoResults" class="no-results" style="display: none;">
-                    <h3 data-fr="😕 Personne dans cette catégorie" data-en="😕 Nobody in this category">😕 ما كاين حتى واحد فهاد الصنف</h3>
+                    <h3 data-fr="😕 Personne dans cette catégorie" data-en="😕 Nobody in this category">😕 ما كاين حتى
+                        واحد فهاد الصنف</h3>
                     <p data-fr="Essaie une autre catégorie." data-en="Try another category.">جرب صنف آخر.</p>
                 </div>
 
@@ -441,22 +671,46 @@
                 <div class="avail-cta">
                     <div>
                         <h3 data-fr="Tu cherches du travail ?" data-en="Looking for work?">كتقلب على خدمة؟</h3>
-                        <p data-fr="Envoie-nous ton prénom, ton âge, ton village et ce que tu sais faire sur WhatsApp. On publie ta fiche gratuitement." data-en="Send us your first name, age, village and what you can do on WhatsApp. We publish your card for free.">صيفط لينا سميتك، عمرك، دوارك وشنو كتعرف دير فـ واتساب. حنا كننشرو الكارت ديالك فابور.</p>
+                        <p data-fr="Envoie-nous ton prénom, ton âge, ton village et ce que tu sais faire sur WhatsApp. On publie ta fiche gratuitement."
+                            data-en="Send us your first name, age, village and what you can do on WhatsApp. We publish your card for free.">
+                            صيفط لينا سميتك، عمرك، دوارك وشنو كتعرف دير فـ واتساب. حنا كننشرو الكارت ديالك فابور.</p>
                     </div>
-                    <a href="https://wa.me/212786390922?text=بغيت+نحط+الكارت+ديالي+فـ+حرفيين+وشباب+واجدين+يخدمو" target="_blank" rel="noopener" class="cta-btn cta-primary" data-fr="Publier mon profil 💬" data-en="Publish my profile 💬">حط الكارت ديالي 💬</a>
+                    <a href="https://wa.me/212786390922?text=بغيت+نحط+الكارت+ديالي+فـ+حرفيين+وشباب+واجدين+يخدمو"
+                        target="_blank" rel="noopener" class="cta-btn cta-primary" data-fr="Publier mon profil 💬"
+                        data-en="Publish my profile 💬">حط الكارت ديالي 💬</a>
                 </div>
             </section>
 
             <section class="section-container" id="zones">
                 <div class="section-header">
-                    <h2 data-fr="Les zones que nous couvrons actuellement" data-en="Areas we currently cover">المناطق اللي كنغطيو حالياً</h2>
-                    <p data-fr="On commence par Belfaa et les environs pour être proches des gens" data-en="We start with Belfaa and nearby areas to stay close to people">بدينا ببلفاع والنواحي القريبة باش نكونو قراب من الناس</p>
+                    <h2 data-fr="Les zones que nous couvrons actuellement" data-en="Areas we currently cover">المناطق
+                        اللي كنغطيو حالياً</h2>
+                    <p data-fr="On commence par Belfaa et les environs pour être proches des gens"
+                        data-en="We start with Belfaa and nearby areas to stay close to people">بدينا ببلفاع والنواحي
+                        القريبة باش نكونو قراب من الناس</p>
                 </div>
                 <div class="zones-grid">
-                    <div class="zone-card"><h4 data-fr="📍 Belfaa centre et douars" data-en="📍 Belfaa center and villages">📍 بلفاع المركز والواوير</h4><p data-fr="Shops, garages, salons et fermes" data-en="Shops, garages, salons and farms">المحلات، الكراجات، الصالونات والضيعات</p></div>
-                    <div class="zone-card"><h4 data-fr="📍 Commune d'Inchaden" data-en="📍 Inchaden commune">📍 جماعة إنشادن</h4><p data-fr="Fermes, stations de conditionnement et ateliers" data-en="Farms, packing stations and workshops">الفوارم، محطات التلفيف، والورشات</p></div>
-                    <div class="zone-card"><h4 data-fr="📍 Commune de Massa" data-en="📍 Massa commune">📍 جماعة ماسة</h4><p data-fr="Artisanat, commerce et services" data-en="Trades, business and services">الحرف، التجارة، والخدمات</p></div>
-                    <div class="zone-card"><h4 data-fr="📍 Biougra et environs" data-en="📍 Biougra and nearby">📍 بيوكرى والنواحي</h4><p data-fr="Entreprises, dépôts et stations" data-en="Companies, depots and stations">الشركات، الديبوات، والسطاسيونات</p></div>
+                    <div class="zone-card">
+                        <h4 data-fr="📍 Belfaa centre et douars" data-en="📍 Belfaa center and villages">📍 بلفاع المركز
+                            والواوير</h4>
+                        <p data-fr="Shops, garages, salons et fermes" data-en="Shops, garages, salons and farms">
+                            المحلات، الكراجات، الصالونات والضيعات</p>
+                    </div>
+                    <div class="zone-card">
+                        <h4 data-fr="📍 Commune d'Inchaden" data-en="📍 Inchaden commune">📍 جماعة إنشادن</h4>
+                        <p data-fr="Fermes, stations de conditionnement et ateliers"
+                            data-en="Farms, packing stations and workshops">الفوارم، محطات التلفيف، والورشات</p>
+                    </div>
+                    <div class="zone-card">
+                        <h4 data-fr="📍 Commune de Massa" data-en="📍 Massa commune">📍 جماعة ماسة</h4>
+                        <p data-fr="Artisanat, commerce et services" data-en="Trades, business and services">الحرف،
+                            التجارة، والخدمات</p>
+                    </div>
+                    <div class="zone-card">
+                        <h4 data-fr="📍 Biougra et environs" data-en="📍 Biougra and nearby">📍 بيوكرى والنواحي</h4>
+                        <p data-fr="Entreprises, dépôts et stations" data-en="Companies, depots and stations">الشركات،
+                            الديبوات، والسطاسيونات</p>
+                    </div>
                 </div>
             </section>
         </main>
@@ -467,137 +721,246 @@
         <div class="section-container">
 
             <div class="page-head">
-                <span class="page-kicker" data-fr="💼 Offres de services" data-en="💼 Service offers">💼 عروض الخدمات</span>
-                <h2 data-fr="Toutes les offres de services à Belfaa et alentours" data-en="All service offers in Belfaa and nearby">جميع عروض الخدمات فـ بلفاع والنواحي</h2>
-                <p data-fr="Trouve ta place parmi des offres variées : agriculture, mécanique, menuiserie, coiffure, cafés, stations de conditionnement..." data-en="Find your place among varied offers: farming, mechanics, carpentry, barbering, cafés, packing stations...">لقى بلاصتك بين عروض متنوعة: فلاحة، ميكانيك، نجارة، حلاقة، مقاهي، محطات التلفيف...</p>
-                <button class="btn-back dark" onclick="showHomePage()" data-fr="🔙 Retour à l'accueil" data-en="🔙 Back to home">🔙 رجوع للرئيسية</button>
+                <span class="page-kicker" data-fr="💼 Offres de services" data-en="💼 Service offers">💼 عروض
+                    الخدمات</span>
+                <h2 data-fr="Toutes les offres de services à Belfaa et alentours"
+                    data-en="All service offers in Belfaa and nearby">جميع عروض الخدمات فـ بلفاع والنواحي</h2>
+                <p data-fr="Trouve ta place parmi des offres variées : agriculture, mécanique, menuiserie, coiffure, cafés, stations de conditionnement..."
+                    data-en="Find your place among varied offers: farming, mechanics, carpentry, barbering, cafés, packing stations...">
+                    لقى بلاصتك بين عروض متنوعة: فلاحة، ميكانيك، نجارة، حلاقة، مقاهي، محطات التلفيف...</p>
+                <button class="btn-back dark" onclick="showHomePage()" data-fr="🔙 Retour à l'accueil"
+                    data-en="🔙 Back to home">🔙 رجوع للرئيسية</button>
             </div>
 
             <div class="filters-bar">
                 <div class="filters-container">
-                    <button class="filter-btn active" onclick="filterCards('servicesGrid','all', this)" data-fr="Tout 📋" data-en="All 📋">الكل 📋</button>
-                    <button class="filter-btn" onclick="filterCards('servicesGrid','craft', this)" data-fr="Artisanat 🔧" data-en="Trades 🔧">حرف وصناعة 🔧</button>
-                    <button class="filter-btn" onclick="filterCards('servicesGrid','service', this)" data-fr="Coiffure &amp; cafés ✂️☕" data-en="Barber &amp; cafés ✂️☕">حلاقة ومقاهي ✂️☕</button>
-                    <button class="filter-btn" onclick="filterCards('servicesGrid','agri', this)" data-fr="Agriculture 🚜" data-en="Farming 🚜">فلاحة وسطاسيونات 🚜</button>
+                    <button class="filter-btn active" onclick="filterCards('servicesGrid','all', this)"
+                        data-fr="Tout 📋" data-en="All 📋">الكل 📋</button>
+                    <button class="filter-btn" onclick="filterCards('servicesGrid','craft', this)"
+                        data-fr="Artisanat 🔧" data-en="Trades 🔧">حرف وصناعة 🔧</button>
+                    <button class="filter-btn" onclick="filterCards('servicesGrid','service', this)"
+                        data-fr="Coiffure &amp; cafés ✂️☕" data-en="Barber &amp; cafés ✂️☕">حلاقة ومقاهي ✂️☕</button>
+                    <button class="filter-btn" onclick="filterCards('servicesGrid','agri', this)"
+                        data-fr="Agriculture 🚜" data-en="Farming 🚜">فلاحة وسطاسيونات 🚜</button>
                 </div>
-                <div class="results-counter" data-fr="Offres disponibles : <span id=&quot;servicesCount&quot;>6</span>" data-en="Available offers: <span id=&quot;servicesCount&quot;>6</span>">العروض المتوفرة: <span id="servicesCount">6</span></div>
+                <div class="results-counter" data-fr="Offres disponibles : <span id=&quot;servicesCount&quot;>6</span>"
+                    data-en="Available offers: <span id=&quot;servicesCount&quot;>6</span>">العروض المتوفرة: <span
+                        id="servicesCount">6</span></div>
             </div>
 
             <div class="jobs-grid" id="servicesGrid">
 
                 <article class="job-card" data-category="craft">
                     <div class="card-image img-mechanic">
-                        <span class="job-tag tag-craft" data-fr="Mécanique auto" data-en="Auto mechanics">ميكانيك السيارات</span>
+                        <span class="job-tag tag-craft" data-fr="Mécanique auto" data-en="Auto mechanics">ميكانيك
+                            السيارات</span>
                         <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Recherche assistant mécanicien (apprenti/stage)" data-en="Mechanic helper wanted (apprentice/intern)">مطلوب مساعد ميكانيكي (أبرونتي / سطاج)</h3>
-                        <p class="job-location" data-fr="📍 Garage mécanique - Route nationale, Belfaa" data-en="📍 Mechanics garage - National road, Belfaa">📍 كراج الميكانيك - الطريق الوطنية بلفاع</p>
+                        <h3 class="job-title" data-fr="Recherche assistant mécanicien (apprenti/stage)"
+                            data-en="Mechanic helper wanted (apprentice/intern)">مطلوب مساعد ميكانيكي (أبرونتي / سطاج)
+                        </h3>
+                        <p class="job-location" data-fr="📍 Garage mécanique - Route nationale, Belfaa"
+                            data-en="📍 Mechanics garage - National road, Belfaa">📍 كراج الميكانيك - الطريق الوطنية
+                            بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Horaire :</strong> 8h30 à 18h30" data-en="⏱️ <strong>Hours:</strong> 8:30 AM to 6:30 PM">⏱️ <strong>التوقيت:</strong> من 8:30 الصباح لـ 6:30 العشية</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité hebdomadaire + apprentissage" data-en="💰 <strong>Pay:</strong> weekly allowance + learning the trade">💰 <strong>الخلصة:</strong> تعويض أسبوعي + تعلم الحرفة</div>
-                            <div data-fr="🛠️ <strong>Domaine :</strong> réparation voitures et pick-up" data-en="🛠️ <strong>Field:</strong> car and pickup repair">🛠️ <strong>المجال:</strong> إصلاح السيارات والبيكوب</div>
-                            <div data-fr="👤 <strong>Profil :</strong> jeune sérieux qui veut apprendre le métier" data-en="👤 <strong>Requirements:</strong> serious guy wanting to learn the craft">👤 <strong>الشروط:</strong> دري معقول وباغي يشد الصنعة بيديه</div>
+                            <div data-fr="⏱️ <strong>Horaire :</strong> 8h30 à 18h30"
+                                data-en="⏱️ <strong>Hours:</strong> 8:30 AM to 6:30 PM">⏱️ <strong>التوقيت:</strong> من
+                                8:30 الصباح لـ 6:30 العشية</div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité hebdomadaire + apprentissage"
+                                data-en="💰 <strong>Pay:</strong> weekly allowance + learning the trade">💰
+                                <strong>الخلصة:</strong> تعويض أسبوعي + تعلم الحرفة
+                            </div>
+                            <div data-fr="🛠️ <strong>Domaine :</strong> réparation voitures et pick-up"
+                                data-en="🛠️ <strong>Field:</strong> car and pickup repair">🛠️ <strong>المجال:</strong>
+                                إصلاح السيارات والبيكوب</div>
+                            <div data-fr="👤 <strong>Profil :</strong> jeune sérieux qui veut apprendre le métier"
+                                data-en="👤 <strong>Requirements:</strong> serious guy wanting to learn the craft">👤
+                                <strong>الشروط:</strong> دري معقول وباغي يشد الصنعة بيديه
+                            </div>
                         </div>
-                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Contacter le maître 💬" data-en="Contact the master 💬">تواصل مع المعلم 💬</a>
+                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn"
+                            data-fr="Contacter le maître 💬" data-en="Contact the master 💬">تواصل مع المعلم 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card" data-category="craft">
                     <div class="card-image img-carpentry">
-                        <span class="job-tag tag-craft" data-fr="Menuiserie &amp; aluminium" data-en="Carpentry &amp; aluminium">نجارة وألمنيوم</span>
+                        <span class="job-tag tag-craft" data-fr="Menuiserie &amp; aluminium"
+                            data-en="Carpentry &amp; aluminium">نجارة وألمنيوم</span>
                         <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Recherche menuisier ou apprenti bois &amp; aluminium" data-en="Carpenter or apprentice wanted (wood &amp; aluminium)">مطلوب صانع أو متعلم فـ نجارة الخشب والألمنيوم</h3>
-                        <p class="job-location" data-fr="📍 Atelier de menuiserie - Centre-ville, Belfaa" data-en="📍 Carpentry workshop - Town center, Belfaa">📍 ورشة النجارة - حي المركز بلفاع</p>
+                        <h3 class="job-title" data-fr="Recherche menuisier ou apprenti bois &amp; aluminium"
+                            data-en="Carpenter or apprentice wanted (wood &amp; aluminium)">مطلوب صانع أو متعلم فـ نجارة
+                            الخشب والألمنيوم</h3>
+                        <p class="job-location" data-fr="📍 Atelier de menuiserie - Centre-ville, Belfaa"
+                            data-en="📍 Carpentry workshop - Town center, Belfaa">📍 ورشة النجارة - حي المركز بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Horaire :</strong> horaire artisan (vendredi libre)" data-en="⏱️ <strong>Hours:</strong> standard craft hours (Friday off)">⏱️ <strong>التوقيت:</strong> توقيت الحرفيين العادي (الجمعة عطلة)</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> 80 à 120 DH/jour (selon niveau)" data-en="💰 <strong>Pay:</strong> 80–120 MAD/day (based on skill)">💰 <strong>الخلصة:</strong> من 80 لـ 120 درهم فالنهار (حسب المعرفة)</div>
-                            <div data-fr="🪚 <strong>Domaine :</strong> découpe, assemblage, pose" data-en="🪚 <strong>Field:</strong> cutting, assembly, fitting">🪚 <strong>المجال:</strong> تفصيل، مونطاج وتركيب</div>
-                            <div data-fr="👤 <strong>Profil :</strong> sait tracer et manipuler le matériel" data-en="👤 <strong>Requirements:</strong> can measure and handle tools">👤 <strong>الشروط:</strong> كيعرف يعبر ويخدم بالماتريال</div>
+                            <div data-fr="⏱️ <strong>Horaire :</strong> horaire artisan (vendredi libre)"
+                                data-en="⏱️ <strong>Hours:</strong> standard craft hours (Friday off)">⏱️
+                                <strong>التوقيت:</strong> توقيت الحرفيين العادي (الجمعة عطلة)
+                            </div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> 80 à 120 DH/jour (selon niveau)"
+                                data-en="💰 <strong>Pay:</strong> 80–120 MAD/day (based on skill)">💰
+                                <strong>الخلصة:</strong> من 80 لـ 120 درهم فالنهار (حسب المعرفة)
+                            </div>
+                            <div data-fr="🪚 <strong>Domaine :</strong> découpe, assemblage, pose"
+                                data-en="🪚 <strong>Field:</strong> cutting, assembly, fitting">🪚
+                                <strong>المجال:</strong> تفصيل، مونطاج وتركيب
+                            </div>
+                            <div data-fr="👤 <strong>Profil :</strong> sait tracer et manipuler le matériel"
+                                data-en="👤 <strong>Requirements:</strong> can measure and handle tools">👤
+                                <strong>الشروط:</strong> كيعرف يعبر ويخدم بالماتريال
+                            </div>
                         </div>
-                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Contacter le patron de l'atelier 💬" data-en="Contact the workshop owner 💬">تواصل مع مول الورشة 💬</a>
+                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn"
+                            data-fr="Contacter le patron de l'atelier 💬" data-en="Contact the workshop owner 💬">تواصل
+                            مع مول الورشة 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card" data-category="service">
                     <div class="card-image img-barber">
-                        <span class="job-tag tag-service" data-fr="Coiffure homme" data-en="Men's barbering">حلاقة رجالية</span>
+                        <span class="job-tag tag-service" data-fr="Coiffure homme" data-en="Men's barbering">حلاقة
+                            رجالية</span>
                         <span class="date-badge" data-fr="Hier" data-en="Yesterday">أمس</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Recherche coiffeur (ou apprenti avec bases)" data-en="Barber wanted (or trainee with basics)">مطلوب حلاق شاب (أو متدرب عندو مبادئ)</h3>
-                        <p class="job-location" data-fr="📍 Salon moderne - Centre de Belfaa" data-en="📍 Modern salon - Belfaa center">📍 صالون عصري - وسط بلفاع</p>
+                        <h3 class="job-title" data-fr="Recherche coiffeur (ou apprenti avec bases)"
+                            data-en="Barber wanted (or trainee with basics)">مطلوب حلاق شاب (أو متدرب عندو مبادئ)</h3>
+                        <p class="job-location" data-fr="📍 Salon moderne - Centre de Belfaa"
+                            data-en="📍 Modern salon - Belfaa center">📍 صالون عصري - وسط بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Horaire :</strong> 10h à 22h" data-en="⏱️ <strong>Hours:</strong> 10 AM to 10 PM">⏱️ <strong>التوقيت:</strong> من 10:00 الصباح لـ 10:00 الليل</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> pourcentage ou salaire mensuel" data-en="💰 <strong>Pay:</strong> commission or monthly salary">💰 <strong>النظام:</strong> النسبة (Pourcentage) أو خلصة شهرية</div>
-                            <div data-fr="✂️ <strong>Domaine :</strong> coiffure moderne et traditionnelle" data-en="✂️ <strong>Field:</strong> modern and traditional cuts">✂️ <strong>المجال:</strong> حلاقة عصرية وتقليدية</div>
-                            <div data-fr="👤 <strong>Profil :</strong> tenue soignée, bon contact client" data-en="👤 <strong>Requirements:</strong> neat look, good client relations">👤 <strong>الشروط:</strong> الهندام النقي وحسن التعامل مع الكليان</div>
+                            <div data-fr="⏱️ <strong>Horaire :</strong> 10h à 22h"
+                                data-en="⏱️ <strong>Hours:</strong> 10 AM to 10 PM">⏱️ <strong>التوقيت:</strong> من
+                                10:00 الصباح لـ 10:00 الليل</div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> pourcentage ou salaire mensuel"
+                                data-en="💰 <strong>Pay:</strong> commission or monthly salary">💰
+                                <strong>النظام:</strong> النسبة (Pourcentage) أو خلصة شهرية
+                            </div>
+                            <div data-fr="✂️ <strong>Domaine :</strong> coiffure moderne et traditionnelle"
+                                data-en="✂️ <strong>Field:</strong> modern and traditional cuts">✂️
+                                <strong>المجال:</strong> حلاقة عصرية وتقليدية
+                            </div>
+                            <div data-fr="👤 <strong>Profil :</strong> tenue soignée, bon contact client"
+                                data-en="👤 <strong>Requirements:</strong> neat look, good client relations">👤
+                                <strong>الشروط:</strong> الهندام النقي وحسن التعامل مع الكليان
+                            </div>
                         </div>
-                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Contacter le patron du salon 💬" data-en="Contact the salon owner 💬">تواصل مع مول الصالون 💬</a>
+                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn"
+                            data-fr="Contacter le patron du salon 💬" data-en="Contact the salon owner 💬">تواصل مع مول
+                            الصالون 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card" data-category="agri">
                     <div class="card-image img-agri">
-                        <span class="job-tag tag-agri" data-fr="Agriculture &amp; fermes" data-en="Farming &amp; estates">فلاحة وضيعات</span>
+                        <span class="job-tag tag-agri" data-fr="Agriculture &amp; fermes"
+                            data-en="Farming &amp; estates">فلاحة وضيعات</span>
                         <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Recherche technicien ou stagiaire en irrigation" data-en="Irrigation technician or intern wanted">مطلوب تقني أو سطاجيير فالري (Irrigation)</h3>
-                        <p class="job-location" data-fr="📍 Ferme - Commune d'Inchaden" data-en="📍 Farm - Inchaden commune">📍 ضيعة فلاحية - جماعة إنشادن</p>
+                        <h3 class="job-title" data-fr="Recherche technicien ou stagiaire en irrigation"
+                            data-en="Irrigation technician or intern wanted">مطلوب تقني أو سطاجيير فالري (Irrigation)
+                        </h3>
+                        <p class="job-location" data-fr="📍 Ferme - Commune d'Inchaden"
+                            data-en="📍 Farm - Inchaden commune">📍 ضيعة فلاحية - جماعة إنشادن</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Horaire :</strong> 7h30 à 15h30" data-en="⏱️ <strong>Hours:</strong> 7:30 AM to 3:30 PM">⏱️ <strong>التوقيت:</strong> من 7:30 الصباح لـ 3:30 العشية</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> + possibilité d'embauche" data-en="💰 <strong>Pay:</strong> + possible permanent contract">💰 <strong>الخلصة:</strong> + إمكانية الترسيم</div>
-                            <div data-fr="🚌 <strong>Transport :</strong> fourni depuis Belfaa" data-en="🚌 <strong>Transport:</strong> provided from Belfaa">🚌 <strong>النقل:</strong> متوفر من مركز بلفاع</div>
-                            <div data-fr="👤 <strong>Profil :</strong> maîtrise goutte-à-goutte et fertilisation" data-en="👤 <strong>Requirements:</strong> knows drip irrigation and fertilizing">👤 <strong>الشروط:</strong> فاهم فـالسقي بالتنقيط والتسميد</div>
+                            <div data-fr="⏱️ <strong>Horaire :</strong> 7h30 à 15h30"
+                                data-en="⏱️ <strong>Hours:</strong> 7:30 AM to 3:30 PM">⏱️ <strong>التوقيت:</strong> من
+                                7:30 الصباح لـ 3:30 العشية</div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> + possibilité d'embauche"
+                                data-en="💰 <strong>Pay:</strong> + possible permanent contract">💰
+                                <strong>الخلصة:</strong> + إمكانية الترسيم
+                            </div>
+                            <div data-fr="🚌 <strong>Transport :</strong> fourni depuis Belfaa"
+                                data-en="🚌 <strong>Transport:</strong> provided from Belfaa">🚌 <strong>النقل:</strong>
+                                متوفر من مركز بلفاع</div>
+                            <div data-fr="👤 <strong>Profil :</strong> maîtrise goutte-à-goutte et fertilisation"
+                                data-en="👤 <strong>Requirements:</strong> knows drip irrigation and fertilizing">👤
+                                <strong>الشروط:</strong> فاهم فـالسقي بالتنقيط والتسميد
+                            </div>
                         </div>
-                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Contacter le responsable de la ferme 💬" data-en="Contact the farm manager 💬">تواصل مع مسؤول الضيعة 💬</a>
+                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn"
+                            data-fr="Contacter le responsable de la ferme 💬"
+                            data-en="Contact the farm manager 💬">تواصل مع مسؤول الضيعة 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card" data-category="service">
                     <div class="card-image img-cafe">
-                        <span class="job-tag tag-service" data-fr="Cafés &amp; snacks" data-en="Cafés &amp; snack bars">مقاهي ومطاعم</span>
+                        <span class="job-tag tag-service" data-fr="Cafés &amp; snacks"
+                            data-en="Cafés &amp; snack bars">مقاهي ومطاعم</span>
                         <span class="date-badge" data-fr="Il y a 2 jours" data-en="2 days ago">منذ يومين</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Recherche serveur et aide-snack" data-en="Waiter and snack helper wanted">مطلوب سرباي (Serveur) ومساعد فـ سناك</h3>
-                        <p class="job-location" data-fr="📍 Café et snack - Centre commercial, Belfaa" data-en="📍 Café and snack - Commercial center, Belfaa">📍 مقهى وسناك - المركز التجاري بلفاع</p>
+                        <h3 class="job-title" data-fr="Recherche serveur et aide-snack"
+                            data-en="Waiter and snack helper wanted">مطلوب سرباي (Serveur) ومساعد فـ سناك</h3>
+                        <p class="job-location" data-fr="📍 Café et snack - Centre commercial, Belfaa"
+                            data-en="📍 Café and snack - Commercial center, Belfaa">📍 مقهى وسناك - المركز التجاري بلفاع
+                        </p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Horaire :</strong> équipes d'après-midi (15h à 23h)" data-en="⏱️ <strong>Shift:</strong> afternoon (3 PM to 11 PM)">⏱️ <strong>التوقيت:</strong> شفت العشية (من 3:00 لـ 11:00 الليل)</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> 75 DH/jour + repas" data-en="💰 <strong>Pay:</strong> 75 MAD/day + meals">💰 <strong>الخلصة:</strong> 75 درهم فالنهار + الماكلة</div>
-                            <div data-fr="☕ <strong>Domaine :</strong> prise de commandes et service clients" data-en="☕ <strong>Field:</strong> taking orders and serving customers">☕ <strong>المجال:</strong> تقديم الطلبات وخدمة الزبناء</div>
-                            <div data-fr="👤 <strong>Profil :</strong> rapide, actif et respectueux" data-en="👤 <strong>Requirements:</strong> quick, active and respectful">👤 <strong>الشروط:</strong> خفة اليد، النشاط، والاحترام</div>
+                            <div data-fr="⏱️ <strong>Horaire :</strong> équipes d'après-midi (15h à 23h)"
+                                data-en="⏱️ <strong>Shift:</strong> afternoon (3 PM to 11 PM)">⏱️
+                                <strong>التوقيت:</strong> شفت العشية (من 3:00 لـ 11:00 الليل)
+                            </div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> 75 DH/jour + repas"
+                                data-en="💰 <strong>Pay:</strong> 75 MAD/day + meals">💰 <strong>الخلصة:</strong> 75
+                                درهم فالنهار + الماكلة</div>
+                            <div data-fr="☕ <strong>Domaine :</strong> prise de commandes et service clients"
+                                data-en="☕ <strong>Field:</strong> taking orders and serving customers">☕
+                                <strong>المجال:</strong> تقديم الطلبات وخدمة الزبناء
+                            </div>
+                            <div data-fr="👤 <strong>Profil :</strong> rapide, actif et respectueux"
+                                data-en="👤 <strong>Requirements:</strong> quick, active and respectful">👤
+                                <strong>الشروط:</strong> خفة اليد، النشاط، والاحترام
+                            </div>
                         </div>
-                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Contacter le patron du snack 💬" data-en="Contact the snack owner 💬">تواصل مع مول السناك 💬</a>
+                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn"
+                            data-fr="Contacter le patron du snack 💬" data-en="Contact the snack owner 💬">تواصل مع مول
+                            السناك 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card" data-category="agri">
                     <div class="card-image img-station">
-                        <span class="job-tag tag-agri" data-fr="Station de conditionnement" data-en="Packing station">محطة تلفيف</span>
+                        <span class="job-tag tag-agri" data-fr="Station de conditionnement"
+                            data-en="Packing station">محطة تلفيف</span>
                         <span class="date-badge" data-fr="Il y a 3 jours" data-en="3 days ago">منذ 3 أيام</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Recherche pointeur pour enregistrer les marchandises" data-en="Pointer wanted to record goods">مطلوب بوانتور (Pointeur) لتسجيل السلعة</h3>
-                        <p class="job-location" data-fr="📍 Station de conditionnement - Route de Massa" data-en="📍 Packing station - Massa road">📍 سطاسيون التلفيف - طريق ماسة</p>
+                        <h3 class="job-title" data-fr="Recherche pointeur pour enregistrer les marchandises"
+                            data-en="Pointer wanted to record goods">مطلوب بوانتور (Pointeur) لتسجيل السلعة</h3>
+                        <p class="job-location" data-fr="📍 Station de conditionnement - Route de Massa"
+                            data-en="📍 Packing station - Massa road">📍 سطاسيون التلفيف - طريق ماسة</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Régime :</strong> équipes + heures sup" data-en="⏱️ <strong>Schedule:</strong> shifts + overtime">⏱️ <strong>النظام:</strong> توقيت البواكير + السوايع الإضافية</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> salaire + CNSS" data-en="💰 <strong>Pay:</strong> salary + social security">💰 <strong>الخلصة:</strong> السميگ + لاكنسس (CNSS)</div>
-                            <div data-fr="🚌 <strong>Transport :</strong> navette gratuite" data-en="🚌 <strong>Transport:</strong> free shuttle">🚌 <strong>النقل:</strong> الترونسبور فابور</div>
-                            <div data-fr="👤 <strong>Profil :</strong> lit, écrit et calcule bien" data-en="👤 <strong>Requirements:</strong> reads, writes and counts well">👤 <strong>الشروط:</strong> كيعرف يقرا ويكتب ويحساب مزيان</div>
+                            <div data-fr="⏱️ <strong>Régime :</strong> équipes + heures sup"
+                                data-en="⏱️ <strong>Schedule:</strong> shifts + overtime">⏱️ <strong>النظام:</strong>
+                                توقيت البواكير + السوايع الإضافية</div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> salaire + CNSS"
+                                data-en="💰 <strong>Pay:</strong> salary + social security">💰 <strong>الخلصة:</strong>
+                                السميگ + لاكنسس (CNSS)</div>
+                            <div data-fr="🚌 <strong>Transport :</strong> navette gratuite"
+                                data-en="🚌 <strong>Transport:</strong> free shuttle">🚌 <strong>النقل:</strong>
+                                الترونسبور فابور</div>
+                            <div data-fr="👤 <strong>Profil :</strong> lit, écrit et calcule bien"
+                                data-en="👤 <strong>Requirements:</strong> reads, writes and counts well">👤
+                                <strong>الشروط:</strong> كيعرف يقرا ويكتب ويحساب مزيان
+                            </div>
                         </div>
-                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Contacter la station 💬" data-en="Contact the station 💬">تواصل مع السطاسيون 💬</a>
+                        <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="whatsapp-btn"
+                            data-fr="Contacter la station 💬" data-en="Contact the station 💬">تواصل مع السطاسيون 💬</a>
                     </div>
                 </article>
 
             </div>
 
             <div class="no-results" id="servicesNoResults" style="display: none;">
-                <h3 data-fr="😕 Aucune offre dans cette catégorie" data-en="😕 No offer in this category">😕 ما كاين حتى عرض فهاد الصنف</h3>
-                <p data-fr="Essaie une autre catégorie ou retourne à l'accueil." data-en="Try another category or go back home.">جرب صنف آخر ولا رجع للرئيسية.</p>
+                <h3 data-fr="😕 Aucune offre dans cette catégorie" data-en="😕 No offer in this category">😕 ما كاين حتى
+                    عرض فهاد الصنف</h3>
+                <p data-fr="Essaie une autre catégorie ou retourne à l'accueil."
+                    data-en="Try another category or go back home.">جرب صنف آخر ولا رجع للرئيسية.</p>
             </div>
         </div>
     </section>
@@ -607,137 +970,244 @@
         <div class="section-container">
 
             <div class="page-head stage-head">
-                <span class="page-kicker" data-fr="🎓 Offres de stage" data-en="🎓 Internship offers">🎓 عروض Stage</span>
-                <h2 data-fr="Stages pour les jeunes à Belfaa et alentours" data-en="Internships for youth in Belfaa and nearby">عروض Stage للشباب فـ بلفاع والنواحي</h2>
-                <p data-fr="6 opportunités de stage pour apprendre un métier sur le terrain, avec des artisans et des entreprises locales." data-en="6 internship opportunities to learn a trade on the ground, with local craftsmen and companies.">6 فرص ديال Stage باش تتعلم صنعة ميدانية مع الصنايعية والشركات المحلية.</p>
-                <button class="btn-back dark" onclick="showHomePage()" data-fr="🔙 Retour à l'accueil" data-en="🔙 Back to home">🔙 رجوع للرئيسية</button>
+                <span class="page-kicker" data-fr="🎓 Offres de stage" data-en="🎓 Internship offers">🎓 عروض
+                    Stage</span>
+                <h2 data-fr="Stages pour les jeunes à Belfaa et alentours"
+                    data-en="Internships for youth in Belfaa and nearby">عروض Stage للشباب فـ بلفاع والنواحي</h2>
+                <p data-fr="6 opportunités de stage pour apprendre un métier sur le terrain, avec des artisans et des entreprises locales."
+                    data-en="6 internship opportunities to learn a trade on the ground, with local craftsmen and companies.">
+                    6 فرص ديال Stage باش تتعلم صنعة ميدانية مع الصنايعية والشركات المحلية.</p>
+                <button class="btn-back dark" onclick="showHomePage()" data-fr="🔙 Retour à l'accueil"
+                    data-en="🔙 Back to home">🔙 رجوع للرئيسية</button>
             </div>
 
             <div class="filters-bar">
                 <div class="filters-container">
-                    <button class="filter-btn active" onclick="filterCards('stageGrid','all', this)" data-fr="Tout 📋" data-en="All 📋">الكل 📋</button>
-                    <button class="filter-btn" onclick="filterCards('stageGrid','craft', this)" data-fr="Artisanat 🔧" data-en="Trades 🔧">حرف وصناعة 🔧</button>
-                    <button class="filter-btn" onclick="filterCards('stageGrid','service', this)" data-fr="Coiffure &amp; cafés ✂️☕" data-en="Barber &amp; cafés ✂️☕">حلاقة ومقاهي ✂️☕</button>
-                    <button class="filter-btn" onclick="filterCards('stageGrid','agri', this)" data-fr="Agriculture 🚜" data-en="Farming 🚜">فلاحة وسطاسيونات 🚜</button>
+                    <button class="filter-btn active" onclick="filterCards('stageGrid','all', this)" data-fr="Tout 📋"
+                        data-en="All 📋">الكل 📋</button>
+                    <button class="filter-btn" onclick="filterCards('stageGrid','craft', this)" data-fr="Artisanat 🔧"
+                        data-en="Trades 🔧">حرف وصناعة 🔧</button>
+                    <button class="filter-btn" onclick="filterCards('stageGrid','service', this)"
+                        data-fr="Coiffure &amp; cafés ✂️☕" data-en="Barber &amp; cafés ✂️☕">حلاقة ومقاهي ✂️☕</button>
+                    <button class="filter-btn" onclick="filterCards('stageGrid','agri', this)" data-fr="Agriculture 🚜"
+                        data-en="Farming 🚜">فلاحة وسطاسيونات 🚜</button>
                 </div>
-                <div class="results-counter" data-fr="Stages disponibles : <span id=&quot;stageCount&quot;>6</span>" data-en="Available internships: <span id=&quot;stageCount&quot;>6</span>">الـ Stages المتوفرة: <span id="stageCount">6</span></div>
+                <div class="results-counter" data-fr="Stages disponibles : <span id=&quot;stageCount&quot;>6</span>"
+                    data-en="Available internships: <span id=&quot;stageCount&quot;>6</span>">الـ Stages المتوفرة: <span
+                        id="stageCount">6</span></div>
             </div>
 
             <div class="jobs-grid" id="stageGrid">
 
                 <article class="job-card stage-card" data-category="craft">
                     <div class="card-image img-mechanic">
-                        <span class="job-tag tag-stage" data-fr="Stage - Mécanique" data-en="Internship - Mechanics">Stage - ميكانيك</span>
+                        <span class="job-tag tag-stage" data-fr="Stage - Mécanique"
+                            data-en="Internship - Mechanics">Stage - ميكانيك</span>
                         <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Stage en mécanique auto (garage partenaire)" data-en="Internship in auto mechanics (partner garage)">Stage فـ ميكانيك السيارات (كراج شريك)</h3>
-                        <p class="job-location" data-fr="📍 Garage - Route nationale, Belfaa" data-en="📍 Garage - National road, Belfaa">📍 كراج - الطريق الوطنية بلفاع</p>
+                        <h3 class="job-title" data-fr="Stage en mécanique auto (garage partenaire)"
+                            data-en="Internship in auto mechanics (partner garage)">Stage فـ ميكانيك السيارات (كراج
+                            شريك)</h3>
+                        <p class="job-location" data-fr="📍 Garage - Route nationale, Belfaa"
+                            data-en="📍 Garage - National road, Belfaa">📍 كراج - الطريق الوطنية بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Durée :</strong> 3 à 6 mois" data-en="⏱️ <strong>Duration:</strong> 3 to 6 months">⏱️ <strong>المدة:</strong> من 3 لـ 6 شهور</div>
-                            <div data-fr="🎓 <strong>Profil :</strong> élèves/jeunes voulant apprendre le métier" data-en="🎓 <strong>Profile:</strong> students/youth wanting to learn the trade">🎓 <strong>الفئة:</strong> تلاميذ وشباب باغين يتعلمو الصنعة</div>
-                            <div data-fr="🛠️ <strong>Contenu :</strong> vidange, freins, diagnostic" data-en="🛠️ <strong>Content:</strong> oil change, brakes, diagnostics">🛠️ <strong>المحتوى:</strong> الفيدونج، الفرانات، الدياغنوستيك</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité de stage" data-en="💰 <strong>Pay:</strong> internship allowance">💰 <strong>التعويض:</strong> منحة الـ Stage</div>
+                            <div data-fr="⏱️ <strong>Durée :</strong> 3 à 6 mois"
+                                data-en="⏱️ <strong>Duration:</strong> 3 to 6 months">⏱️ <strong>المدة:</strong> من 3 لـ
+                                6 شهور</div>
+                            <div data-fr="🎓 <strong>Profil :</strong> élèves/jeunes voulant apprendre le métier"
+                                data-en="🎓 <strong>Profile:</strong> students/youth wanting to learn the trade">🎓
+                                <strong>الفئة:</strong> تلاميذ وشباب باغين يتعلمو الصنعة
+                            </div>
+                            <div data-fr="🛠️ <strong>Contenu :</strong> vidange, freins, diagnostic"
+                                data-en="🛠️ <strong>Content:</strong> oil change, brakes, diagnostics">🛠️
+                                <strong>المحتوى:</strong> الفيدونج، الفرانات، الدياغنوستيك
+                            </div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité de stage"
+                                data-en="💰 <strong>Pay:</strong> internship allowance">💰 <strong>التعويض:</strong>
+                                منحة الـ Stage</div>
                         </div>
-                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+الميكانيك" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬" data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
+                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+الميكانيك" target="_blank"
+                            rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬"
+                            data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card stage-card" data-category="craft">
                     <div class="card-image img-carpentry">
-                        <span class="job-tag tag-stage" data-fr="Stage - Menuiserie" data-en="Internship - Carpentry">Stage - نجارة</span>
+                        <span class="job-tag tag-stage" data-fr="Stage - Menuiserie"
+                            data-en="Internship - Carpentry">Stage - نجارة</span>
                         <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Stage en menuiserie bois &amp; aluminium" data-en="Internship in wood &amp; aluminium carpentry">Stage فـ نجارة الخشب والألمنيوم</h3>
-                        <p class="job-location" data-fr="📍 Atelier de menuiserie - Centre-ville, Belfaa" data-en="📍 Carpentry workshop - Town center, Belfaa">📍 ورشة نجارة - حي المركز بلفاع</p>
+                        <h3 class="job-title" data-fr="Stage en menuiserie bois &amp; aluminium"
+                            data-en="Internship in wood &amp; aluminium carpentry">Stage فـ نجارة الخشب والألمنيوم</h3>
+                        <p class="job-location" data-fr="📍 Atelier de menuiserie - Centre-ville, Belfaa"
+                            data-en="📍 Carpentry workshop - Town center, Belfaa">📍 ورشة نجارة - حي المركز بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Durée :</strong> 1 à 3 mois" data-en="⏱️ <strong>Duration:</strong> 1 to 3 months">⏱️ <strong>المدة:</strong> من شهر لـ 3 شهور</div>
-                            <div data-fr="🎓 <strong>Formation :</strong> encadrement par un maître menuisier" data-en="🎓 <strong>Training:</strong> supervised by a master carpenter">🎓 <strong>التكوين:</strong> تأطير من طرف معلم نجارة</div>
-                            <div data-fr="🪚 <strong>Contenu :</strong> prise de mesures, découpe, pose" data-en="🪚 <strong>Content:</strong> measuring, cutting, fitting">🪚 <strong>المحتوى:</strong> أخذ القياسات، التفصيل، والتركيب</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> selon assiduité" data-en="💰 <strong>Pay:</strong> based on attendance">💰 <strong>التعويض:</strong> حسب المواظبة</div>
+                            <div data-fr="⏱️ <strong>Durée :</strong> 1 à 3 mois"
+                                data-en="⏱️ <strong>Duration:</strong> 1 to 3 months">⏱️ <strong>المدة:</strong> من شهر
+                                لـ 3 شهور</div>
+                            <div data-fr="🎓 <strong>Formation :</strong> encadrement par un maître menuisier"
+                                data-en="🎓 <strong>Training:</strong> supervised by a master carpenter">🎓
+                                <strong>التكوين:</strong> تأطير من طرف معلم نجارة
+                            </div>
+                            <div data-fr="🪚 <strong>Contenu :</strong> prise de mesures, découpe, pose"
+                                data-en="🪚 <strong>Content:</strong> measuring, cutting, fitting">🪚
+                                <strong>المحتوى:</strong> أخذ القياسات، التفصيل، والتركيب
+                            </div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> selon assiduité"
+                                data-en="💰 <strong>Pay:</strong> based on attendance">💰 <strong>التعويض:</strong> حسب
+                                المواظبة</div>
                         </div>
-                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+النجارة" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬" data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
+                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+النجارة" target="_blank"
+                            rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬"
+                            data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card stage-card" data-category="service">
                     <div class="card-image img-barber">
-                        <span class="job-tag tag-stage" data-fr="Stage - Coiffure" data-en="Internship - Barbering">Stage - حلاقة</span>
+                        <span class="job-tag tag-stage" data-fr="Stage - Coiffure"
+                            data-en="Internship - Barbering">Stage - حلاقة</span>
                         <span class="date-badge" data-fr="Hier" data-en="Yesterday">أمس</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Stage en coiffure (apprentissage)" data-en="Internship in barbering (apprenticeship)">Stage فـ الحلاقة (تكوين)</h3>
-                        <p class="job-location" data-fr="📍 Salon - Centre de Belfaa" data-en="📍 Salon - Belfaa center">📍 صالون - وسط بلفاع</p>
+                        <h3 class="job-title" data-fr="Stage en coiffure (apprentissage)"
+                            data-en="Internship in barbering (apprenticeship)">Stage فـ الحلاقة (تكوين)</h3>
+                        <p class="job-location" data-fr="📍 Salon - Centre de Belfaa"
+                            data-en="📍 Salon - Belfaa center">📍 صالون - وسط بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Durée :</strong> 3 mois renouvelables" data-en="⏱️ <strong>Duration:</strong> 3 renewable months">⏱️ <strong>المدة:</strong> 3 شهور قابلة للتجديد</div>
-                            <div data-fr="✂️ <strong>Contenu :</strong> coupes de base, rasage, accueil client" data-en="✂️ <strong>Content:</strong> basic cuts, shaving, client reception">✂️ <strong>المحتوى:</strong> الحلاقة الأساسية، الزير، واستقبال الكليان</div>
-                            <div data-fr="🎓 <strong>Profil :</strong> débutants acceptés (motivés)" data-en="🎓 <strong>Profile:</strong> beginners welcome (motivated)">🎓 <strong>الفئة:</strong> المبتدئين مرحب بهم (بشرط الحماس)</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> plus tard au pourcentage" data-en="💰 <strong>Pay:</strong> later on commission">💰 <strong>التعويض:</strong> من بعد بالنسبة</div>
+                            <div data-fr="⏱️ <strong>Durée :</strong> 3 mois renouvelables"
+                                data-en="⏱️ <strong>Duration:</strong> 3 renewable months">⏱️ <strong>المدة:</strong> 3
+                                شهور قابلة للتجديد</div>
+                            <div data-fr="✂️ <strong>Contenu :</strong> coupes de base, rasage, accueil client"
+                                data-en="✂️ <strong>Content:</strong> basic cuts, shaving, client reception">✂️
+                                <strong>المحتوى:</strong> الحلاقة الأساسية، الزير، واستقبال الكليان
+                            </div>
+                            <div data-fr="🎓 <strong>Profil :</strong> débutants acceptés (motivés)"
+                                data-en="🎓 <strong>Profile:</strong> beginners welcome (motivated)">🎓
+                                <strong>الفئة:</strong> المبتدئين مرحب بهم (بشرط الحماس)
+                            </div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> plus tard au pourcentage"
+                                data-en="💰 <strong>Pay:</strong> later on commission">💰 <strong>التعويض:</strong> من
+                                بعد بالنسبة</div>
                         </div>
-                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+الحلاقة" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬" data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
+                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+الحلاقة" target="_blank"
+                            rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬"
+                            data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card stage-card" data-category="agri">
                     <div class="card-image img-agri">
-                        <span class="job-tag tag-stage" data-fr="Stage - Agriculture" data-en="Internship - Farming">Stage - فلاحة</span>
+                        <span class="job-tag tag-stage" data-fr="Stage - Agriculture"
+                            data-en="Internship - Farming">Stage - فلاحة</span>
                         <span class="date-badge" data-fr="Aujourd'hui" data-en="Today">اليوم</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Stage en agriculture (irrigation &amp; suivi des cultures)" data-en="Internship in farming (irrigation &amp; crop monitoring)">Stage فـ الفلاحة (السقي وتتبع المزروعات)</h3>
-                        <p class="job-location" data-fr="📍 Ferme - Commune d'Inchaden" data-en="📍 Farm - Inchaden commune">📍 ضيعة فلاحية - جماعة إنشادن</p>
+                        <h3 class="job-title" data-fr="Stage en agriculture (irrigation &amp; suivi des cultures)"
+                            data-en="Internship in farming (irrigation &amp; crop monitoring)">Stage فـ الفلاحة (السقي
+                            وتتبع المزروعات)</h3>
+                        <p class="job-location" data-fr="📍 Ferme - Commune d'Inchaden"
+                            data-en="📍 Farm - Inchaden commune">📍 ضيعة فلاحية - جماعة إنشادن</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Durée :</strong> 2 à 6 mois" data-en="⏱️ <strong>Duration:</strong> 2 to 6 months">⏱️ <strong>المدة:</strong> من شهرين لـ 6 شهور</div>
-                            <div data-fr="🎓 <strong>Formation :</strong> suivi par un technicien agricole" data-en="🎓 <strong>Training:</strong> mentored by an agricultural technician">🎓 <strong>التكوين:</strong> مواكبة من تقني فلاحي</div>
-                            <div data-fr="🚌 <strong>Transport :</strong> navette depuis Belfaa" data-en="🚌 <strong>Transport:</strong> shuttle from Belfaa">🚌 <strong>النقل:</strong> ترونسبور من بلفاع</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité + repas" data-en="💰 <strong>Pay:</strong> allowance + meals">💰 <strong>التعويض:</strong> منحة + الماكلة</div>
+                            <div data-fr="⏱️ <strong>Durée :</strong> 2 à 6 mois"
+                                data-en="⏱️ <strong>Duration:</strong> 2 to 6 months">⏱️ <strong>المدة:</strong> من
+                                شهرين لـ 6 شهور</div>
+                            <div data-fr="🎓 <strong>Formation :</strong> suivi par un technicien agricole"
+                                data-en="🎓 <strong>Training:</strong> mentored by an agricultural technician">🎓
+                                <strong>التكوين:</strong> مواكبة من تقني فلاحي
+                            </div>
+                            <div data-fr="🚌 <strong>Transport :</strong> navette depuis Belfaa"
+                                data-en="🚌 <strong>Transport:</strong> shuttle from Belfaa">🚌 <strong>النقل:</strong>
+                                ترونسبور من بلفاع</div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité + repas"
+                                data-en="💰 <strong>Pay:</strong> allowance + meals">💰 <strong>التعويض:</strong> منحة +
+                                الماكلة</div>
                         </div>
-                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+الفلاحة" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬" data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
+                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+الفلاحة" target="_blank"
+                            rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬"
+                            data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card stage-card" data-category="service">
                     <div class="card-image img-cafe">
-                        <span class="job-tag tag-stage" data-fr="Stage - Café &amp; snack" data-en="Internship - Café &amp; snack">Stage - مقهى وسناك</span>
+                        <span class="job-tag tag-stage" data-fr="Stage - Café &amp; snack"
+                            data-en="Internship - Café &amp; snack">Stage - مقهى وسناك</span>
                         <span class="date-badge" data-fr="Il y a 2 jours" data-en="2 days ago">منذ يومين</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Stage en service café &amp; snack (serveur)" data-en="Internship in café &amp; snack service (waiter)">Stage فـ خدمة المقهى والسناك (سرباي)</h3>
-                        <p class="job-location" data-fr="📍 Café &amp; snack - Centre commercial, Belfaa" data-en="📍 Café &amp; snack - Commercial center, Belfaa">📍 مقهى وسناك - المركز التجاري بلفاع</p>
+                        <h3 class="job-title" data-fr="Stage en service café &amp; snack (serveur)"
+                            data-en="Internship in café &amp; snack service (waiter)">Stage فـ خدمة المقهى والسناك
+                            (سرباي)</h3>
+                        <p class="job-location" data-fr="📍 Café &amp; snack - Centre commercial, Belfaa"
+                            data-en="📍 Café &amp; snack - Commercial center, Belfaa">📍 مقهى وسناك - المركز التجاري
+                            بلفاع</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Horaire :</strong> équipe d'après-midi" data-en="⏱️ <strong>Shift:</strong> afternoon shift">⏱️ <strong>التوقيت:</strong> شفت العشية</div>
-                            <div data-fr="☕ <strong>Contenu :</strong> accueil, service, hygiène" data-en="☕ <strong>Content:</strong> reception, service, hygiene">☕ <strong>المحتوى:</strong> الاستقبال، الخدمة، والنظافة</div>
-                            <div data-fr="🎓 <strong>Profil :</strong> à partir de 16 ans, sérieux" data-en="🎓 <strong>Profile:</strong> from 16 years old, serious">🎓 <strong>الفئة:</strong> من 16 عام، جدي ومهتم</div>
-                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité + repas" data-en="💰 <strong>Pay:</strong> allowance + meals">💰 <strong>التعويض:</strong> منحة + الماكلة</div>
+                            <div data-fr="⏱️ <strong>Horaire :</strong> équipe d'après-midi"
+                                data-en="⏱️ <strong>Shift:</strong> afternoon shift">⏱️ <strong>التوقيت:</strong> شفت
+                                العشية</div>
+                            <div data-fr="☕ <strong>Contenu :</strong> accueil, service, hygiène"
+                                data-en="☕ <strong>Content:</strong> reception, service, hygiene">☕
+                                <strong>المحتوى:</strong> الاستقبال، الخدمة، والنظافة
+                            </div>
+                            <div data-fr="🎓 <strong>Profil :</strong> à partir de 16 ans, sérieux"
+                                data-en="🎓 <strong>Profile:</strong> from 16 years old, serious">🎓
+                                <strong>الفئة:</strong> من 16 عام، جدي ومهتم
+                            </div>
+                            <div data-fr="💰 <strong>Rémunération :</strong> indemnité + repas"
+                                data-en="💰 <strong>Pay:</strong> allowance + meals">💰 <strong>التعويض:</strong> منحة +
+                                الماكلة</div>
                         </div>
-                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+المقهى" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬" data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
+                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+المقهى" target="_blank"
+                            rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬"
+                            data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
                     </div>
                 </article>
 
                 <article class="job-card stage-card" data-category="agri">
                     <div class="card-image img-station">
-                        <span class="job-tag tag-stage" data-fr="Stage - Station de conditionnement" data-en="Internship - Packing station">Stage - محطة تلفيف</span>
+                        <span class="job-tag tag-stage" data-fr="Stage - Station de conditionnement"
+                            data-en="Internship - Packing station">Stage - محطة تلفيف</span>
                         <span class="date-badge" data-fr="Il y a 3 jours" data-en="3 days ago">منذ 3 أيام</span>
                     </div>
                     <div class="card-body">
-                        <h3 class="job-title" data-fr="Stage en gestion de stock (station de conditionnement)" data-en="Internship in stock management (packing station)">Stage فـ تدبير المخزون (محطة تلفيف)</h3>
-                        <p class="job-location" data-fr="📍 Station de conditionnement - Route de Massa" data-en="📍 Packing station - Massa road">📍 محطة التلفيف - طريق ماسة</p>
+                        <h3 class="job-title" data-fr="Stage en gestion de stock (station de conditionnement)"
+                            data-en="Internship in stock management (packing station)">Stage فـ تدبير المخزون (محطة
+                            تلفيف)</h3>
+                        <p class="job-location" data-fr="📍 Station de conditionnement - Route de Massa"
+                            data-en="📍 Packing station - Massa road">📍 محطة التلفيف - طريق ماسة</p>
                         <div class="job-details">
-                            <div data-fr="⏱️ <strong>Durée :</strong> 3 à 6 mois" data-en="⏱️ <strong>Duration:</strong> 3 to 6 months">⏱️ <strong>المدة:</strong> من 3 لـ 6 شهور</div>
-                            <div data-fr="📦 <strong>Contenu :</strong> pointage, enregistrement, contrôle qualité" data-en="📦 <strong>Content:</strong> pointing, recording, quality control">📦 <strong>المحتوى:</strong> البوانطاج، التسجيل، ومراقبة الجودة</div>
-                            <div data-fr="🎓 <strong>Profil :</strong> lit, écrit et calcule bien" data-en="🎓 <strong>Profile:</strong> reads, writes and counts well">🎓 <strong>الفئة:</strong> كيعرف يقرا ويكتب ويحساب مزيان</div>
-                            <div data-fr="🚌 <strong>Transport :</strong> navette gratuite" data-en="🚌 <strong>Transport:</strong> free shuttle">🚌 <strong>النقل:</strong> الترونسبور فابور</div>
+                            <div data-fr="⏱️ <strong>Durée :</strong> 3 à 6 mois"
+                                data-en="⏱️ <strong>Duration:</strong> 3 to 6 months">⏱️ <strong>المدة:</strong> من 3 لـ
+                                6 شهور</div>
+                            <div data-fr="📦 <strong>Contenu :</strong> pointage, enregistrement, contrôle qualité"
+                                data-en="📦 <strong>Content:</strong> pointing, recording, quality control">📦
+                                <strong>المحتوى:</strong> البوانطاج، التسجيل، ومراقبة الجودة
+                            </div>
+                            <div data-fr="🎓 <strong>Profil :</strong> lit, écrit et calcule bien"
+                                data-en="🎓 <strong>Profile:</strong> reads, writes and counts well">🎓
+                                <strong>الفئة:</strong> كيعرف يقرا ويكتب ويحساب مزيان
+                            </div>
+                            <div data-fr="🚌 <strong>Transport :</strong> navette gratuite"
+                                data-en="🚌 <strong>Transport:</strong> free shuttle">🚌 <strong>النقل:</strong>
+                                الترونسبور فابور</div>
                         </div>
-                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+محطة+التلفيف" target="_blank" rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬" data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
+                        <a href="https://wa.me/212600000000?text=بغيت+نسجل+فـ+Stage+ديال+محطة+التلفيف" target="_blank"
+                            rel="noopener" class="whatsapp-btn" data-fr="Postuler pour ce stage 💬"
+                            data-en="Apply for this internship 💬">سجل فهاد الـ Stage 💬</a>
                     </div>
                 </article>
 
             </div>
 
             <div class="no-results" id="stageNoResults" style="display: none;">
-                <h3 data-fr="😕 Aucun stage dans cette catégorie" data-en="😕 No internship in this category">😕 ما كاين حتى Stage فهاد الصنف</h3>
-                <p data-fr="Essaie une autre catégorie ou retourne à l'accueil." data-en="Try another category or go back home.">جرب صنف آخر ولا رجع للرئيسية.</p>
+                <h3 data-fr="😕 Aucun stage dans cette catégorie" data-en="😕 No internship in this category">😕 ما كاين
+                    حتى Stage فهاد الصنف</h3>
+                <p data-fr="Essaie une autre catégorie ou retourne à l'accueil."
+                    data-en="Try another category or go back home.">جرب صنف آخر ولا رجع للرئيسية.</p>
             </div>
         </div>
     </section>
@@ -748,27 +1218,39 @@
 
             <div class="page-head">
                 <span class="page-kicker" data-fr="❓ Comment ça marche" data-en="❓ How it works">❓ كيفاش كتخدم</span>
-                <h2 data-fr="Comment utiliser la plateforme « Khadamat Sous » ?" data-en="How to use the &quot;Khadamat Sous&quot; platform?">كيفاش كتخدم منصة "خدمة سوس"؟</h2>
-                <p data-fr="Sans complication ni intermédiaire, tout est clair en 3 étapes" data-en="No hassle, no middlemen — clear in 3 steps">بلا تعقيد وبلا سماسرية، كلشي واضح فـ 3 خطوات</p>
-                <button class="btn-back dark" onclick="showHomePage()" data-fr="🔙 Retour à l'accueil" data-en="🔙 Back to home">🔙 رجوع للرئيسية</button>
+                <h2 data-fr="Comment utiliser la plateforme « Khadamat Sous » ?"
+                    data-en="How to use the &quot;Khadamat Sous&quot; platform?">كيفاش كتخدم منصة "خدمة سوس"؟</h2>
+                <p data-fr="Sans complication ni intermédiaire, tout est clair en 3 étapes"
+                    data-en="No hassle, no middlemen — clear in 3 steps">بلا تعقيد وبلا سماسرية، كلشي واضح فـ 3 خطوات
+                </p>
+                <button class="btn-back dark" onclick="showHomePage()" data-fr="🔙 Retour à l'accueil"
+                    data-en="🔙 Back to home">🔙 رجوع للرئيسية</button>
             </div>
 
             <div class="steps-grid">
-                        <div class="step-card">
-                            <div class="step-num">1</div>
-                            <h3 data-fr="Cherche ton métier" data-en="Find your trade">قلب على الحرفة ديالك</h3>
-                            <p data-fr="Choisis le domaine que tu maîtrises ou que tu veux apprendre (mécanique, menuiserie, coiffure, agriculture...)." data-en="Pick the field you know or want to learn (mechanics, carpentry, barber, farming...).">عزل المجال لي كتعرف ليه ولا باغي تتعلم ليه (ميكانيك، نجارة، حلاقة، فلاحة...).</p>
-                        </div>
-                        <div class="step-card">
-                            <div class="step-num">2</div>
-                            <h3 data-fr="Crée ton CV gratuitement (si tu n'en as pas)" data-en="Build your CV free (if you don't have one)">صاوب CV فابور (إلا ما عندكش)</h3>
-                            <p data-fr="Clique en haut sur « Créer un CV gratuit », remplis tes infos en 1 minute et télécharge le PDF sur ton téléphone." data-en="Click &quot;Free CV&quot; up top, fill your info in a minute and download the PDF to your phone.">كليكي الفوق على "صاوب CV فابور"، عمر معلوماتك فدقيقة وتيليشارجيه PDF فتيليفونك.</p>
-                        </div>
-                        <div class="step-card">
-                            <div class="step-num">3</div>
-                            <h3 data-fr="Contacte direct sur WhatsApp" data-en="Contact directly on WhatsApp">تواصل نيشان فـ واتساب</h3>
-                            <p data-fr="Parle directement avec le maître, le patron ou la ferme et arrange tout sans intermédiaire." data-en="Talk directly to the master, owner or farm and agree without any middleman.">هضر مباشرة مع المعلم ولا مول المحل ولا الضيعة وتافق معاه بلا وسيط.</p>
-                        </div>
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h3 data-fr="Cherche ton métier" data-en="Find your trade">قلب على الحرفة ديالك</h3>
+                    <p data-fr="Choisis le domaine que tu maîtrises ou que tu veux apprendre (mécanique, menuiserie, coiffure, agriculture...)."
+                        data-en="Pick the field you know or want to learn (mechanics, carpentry, barber, farming...).">
+                        عزل المجال لي كتعرف ليه ولا باغي تتعلم ليه (ميكانيك، نجارة، حلاقة، فلاحة...).</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h3 data-fr="Crée ton CV gratuitement (si tu n'en as pas)"
+                        data-en="Build your CV free (if you don't have one)">صاوب CV فابور (إلا ما عندكش)</h3>
+                    <p data-fr="Clique en haut sur « Créer un CV gratuit », remplis tes infos en 1 minute et télécharge le PDF sur ton téléphone."
+                        data-en="Click &quot;Free CV&quot; up top, fill your info in a minute and download the PDF to your phone.">
+                        كليكي الفوق على "صاوب CV فابور"، عمر معلوماتك فدقيقة وتيليشارجيه PDF فتيليفونك.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h3 data-fr="Contacte direct sur WhatsApp" data-en="Contact directly on WhatsApp">تواصل نيشان فـ
+                        واتساب</h3>
+                    <p data-fr="Parle directement avec le maître, le patron ou la ferme et arrange tout sans intermédiaire."
+                        data-en="Talk directly to the master, owner or farm and agree without any middleman.">هضر مباشرة
+                        مع المعلم ولا مول المحل ولا الضيعة وتافق معاه بلا وسيط.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -778,42 +1260,73 @@
 
             <div class="cv-header-bar no-print">
                 <div>
-                    <h2 data-fr="📄 Crée ton CV gratuitement en 1 minute" data-en="📄 Build your CV free in a minute">📄 صاوب الـ CV ديالك فابور فـ دقيقة</h2>
-                    <p data-fr="Remplis les champs du formulaire, ton CV se met à jour en direct, puis télécharge-le en PDF !" data-en="Fill in the form, your CV updates live, then download it as PDF!">عمر الخانات، والـ CV ديالك غيتقاد أوتوماتيك ومن بعد تيليشارجيه PDF!</p>
+                    <h2 data-fr="📄 Crée ton CV gratuitement en 1 minute" data-en="📄 Build your CV free in a minute">📄
+                        صاوب الـ CV ديالك فابور فـ دقيقة</h2>
+                    <p data-fr="Remplis les champs du formulaire, ton CV se met à jour en direct, puis télécharge-le en PDF !"
+                        data-en="Fill in the form, your CV updates live, then download it as PDF!">عمر الخانات، والـ CV
+                        ديالك غيتقاد أوتوماتيك ومن بعد تيليشارجيه PDF!</p>
                 </div>
-                <button class="btn-back" onclick="showHomePage()" data-fr="🔙 Retour aux offres" data-en="🔙 Back to offers">🔙 رجوع لعروض الخدمة</button>
+                <button class="btn-back" onclick="showHomePage()" data-fr="🔙 Retour aux offres"
+                    data-en="🔙 Back to offers">🔙 رجوع لعروض الخدمة</button>
             </div>
 
             <div class="cv-builder-grid">
 
                 <div class="cv-form-card no-print">
-                    <h3 data-fr="1. Entre tes informations ici :" data-en="1. Enter your info here:">1. دخل المعلومات ديالك هنا:</h3>
+                    <h3 data-fr="1. Entre tes informations ici :" data-en="1. Enter your info here:">1. دخل المعلومات
+                        ديالك هنا:</h3>
 
                     <label data-fr="Nom complet :" data-en="Full name:">الاسم الكامل:</label>
-                    <input type="text" id="inName" oninput="updateCV()" placeholder="مثلاً: محمد أيت علي" data-ph-fr="Ex. : Mohamed Ait Ali" data-ph-en="Ex: Mohamed Ait Ali">
+                    <input type="text" id="inName" oninput="updateCV()" placeholder="مثلاً: محمد أيت علي"
+                        data-ph-fr="Ex. : Mohamed Ait Ali" data-ph-en="Ex: Mohamed Ait Ali">
 
-                    <label data-fr="Métier ou poste recherché :" data-en="Trade or job sought:">الحرفة أو المهنة المطلوبة:</label>
-                    <input type="text" id="inJob" oninput="updateCV()" placeholder="مثلاً: مساعد ميكانيكي / تقني فلاحي / حلاق" data-ph-fr="Ex. : assistant mécanicien / technicien agricole / coiffeur" data-ph-en="Ex: mechanic helper / farm technician / barber">
+                    <label data-fr="Métier ou poste recherché :" data-en="Trade or job sought:">الحرفة أو المهنة
+                        المطلوبة:</label>
+                    <input type="text" id="inJob" oninput="updateCV()"
+                        placeholder="مثلاً: مساعد ميكانيكي / تقني فلاحي / حلاق"
+                        data-ph-fr="Ex. : assistant mécanicien / technicien agricole / coiffeur"
+                        data-ph-en="Ex: mechanic helper / farm technician / barber">
 
                     <label data-fr="Téléphone (WhatsApp) :" data-en="Phone (WhatsApp):">رقم الهاتف (واتساب):</label>
-                    <input type="text" id="inPhone" oninput="updateCV()" placeholder="مثلاً: 0612345678" data-ph-fr="Ex. : 0612345678" data-ph-en="Ex: 0612345678">
+                    <input type="text" id="inPhone" oninput="updateCV()" placeholder="مثلاً: 0612345678"
+                        data-ph-fr="Ex. : 0612345678" data-ph-en="Ex: 0612345678">
 
-                    <label data-fr="Adresse / douar / commune :" data-en="Address / village / commune:">العنوان / الدوار / الجماعة:</label>
-                    <input type="text" id="inCity" oninput="updateCV()" placeholder="مثلاً: مركز بلفاع - اشتوكة أيت باها" data-ph-fr="Ex. : centre de Belfaa - Aït Baha" data-ph-en="Ex: Belfaa center - Aït Baha">
+                    <label data-fr="Adresse / douar / commune :" data-en="Address / village / commune:">العنوان / الدوار
+                        / الجماعة:</label>
+                    <input type="text" id="inCity" oninput="updateCV()"
+                        placeholder="مثلاً: مركز بلفاع - اشتوكة أيت باها" data-ph-fr="Ex. : centre de Belfaa - Aït Baha"
+                        data-ph-en="Ex: Belfaa center - Aït Baha">
 
-                    <label data-fr="Que sais-tu faire ? (compétences) :" data-en="What can you do? (skills):">شنو كتعرف دير؟ (المهارات):</label>
-                    <textarea id="inSkills" oninput="updateCV()" rows="3" placeholder="مثلاً: كنقد نخدم فالميكانيك، عندي بيرمي B، جدي ومعقول فالوقت..." data-ph-fr="Ex. : je sais travailler en mécanique, permis B, ponctuel..." data-ph-en="Ex: I can do mechanics, have a B license, punctual..."></textarea>
+                    <label data-fr="Que sais-tu faire ? (compétences) :" data-en="What can you do? (skills):">شنو كتعرف
+                        دير؟ (المهارات):</label>
+                    <textarea id="inSkills" oninput="updateCV()" rows="3"
+                        placeholder="مثلاً: كنقد نخدم فالميكانيك، عندي بيرمي B، جدي ومعقول فالوقت..."
+                        data-ph-fr="Ex. : je sais travailler en mécanique, permis B, ponctuel..."
+                        data-ph-en="Ex: I can do mechanics, have a B license, punctual..."></textarea>
 
-                    <label data-fr="Expériences ou stages effectués :" data-en="Experience or internships done:">التجربة أو السطاجات اللي دوزتي:</label>
-                    <textarea id="inExp" oninput="updateCV()" rows="3" placeholder="مثلاً: خدمت 6 شهور فكراج ببلفاع / دوزت سطاج فضيعة فلاحية..." data-ph-fr="Ex. : 6 mois dans un garage à Belfaa / stage dans une ferme..." data-ph-en="Ex: 6 months in a garage in Belfaa / internship on a farm..."></textarea>
+                    <label data-fr="Expériences ou stages effectués :" data-en="Experience or internships done:">التجربة
+                        أو السطاجات اللي دوزتي:</label>
+                    <textarea id="inExp" oninput="updateCV()" rows="3"
+                        placeholder="مثلاً: خدمت 6 شهور فكراج ببلفاع / دوزت سطاج فضيعة فلاحية..."
+                        data-ph-fr="Ex. : 6 mois dans un garage à Belfaa / stage dans une ferme..."
+                        data-ph-en="Ex: 6 months in a garage in Belfaa / internship on a farm..."></textarea>
 
-                    <label data-fr="Niveau d'études ou formation :" data-en="Education or training:">المستوى الدراسي أو التكوين:</label>
-                    <input type="text" id="inEdu" oninput="updateCV()" placeholder="مثلاً: مستوى خامسة ثانوي + تكوين فالإعلاميات" data-ph-fr="Ex. : 5e année du secondaire + formation en informatique" data-ph-en="Ex: 10th grade + computer training">
+                    <label data-fr="Niveau d'études ou formation :" data-en="Education or training:">المستوى الدراسي أو
+                        التكوين:</label>
+                    <input type="text" id="inEdu" oninput="updateCV()"
+                        placeholder="مثلاً: مستوى خامسة ثانوي + تكوين فالإعلاميات"
+                        data-ph-fr="Ex. : 5e année du secondaire + formation en informatique"
+                        data-ph-en="Ex: 10th grade + computer training">
 
                     <label data-fr="Langues :" data-en="Languages:">اللغات:</label>
-                    <input type="text" id="inLang" oninput="updateCV()" placeholder="مثلاً: الأمازيغية، العربية، شوية د الفرنسية" data-ph-fr="Ex. : amazighe, arabe, un peu de français" data-ph-en="Ex: Amazigh, Arabic, a bit of French">
+                    <input type="text" id="inLang" oninput="updateCV()"
+                        placeholder="مثلاً: الأمازيغية، العربية، شوية د الفرنسية"
+                        data-ph-fr="Ex. : amazighe, arabe, un peu de français"
+                        data-ph-en="Ex: Amazigh, Arabic, a bit of French">
 
-                    <button class="btn-download-pdf" onclick="downloadCV()" data-fr="📥 Télécharger le CV maintenant (PDF)" data-en="📥 Download CV now (PDF)">📥 تيليشارجي الـ CV دابا (PDF)</button>
+                    <button class="btn-download-pdf" onclick="downloadCV()"
+                        data-fr="📥 Télécharger le CV maintenant (PDF)" data-en="📥 Download CV now (PDF)">📥 تيليشارجي
+                        الـ CV دابا (PDF)</button>
                 </div>
 
                 <div class="cv-preview-wrapper">
@@ -828,17 +1341,21 @@
                         </div>
 
                         <div class="cv-section">
-                            <h4 data-fr="🛠️ Compétences et savoir-faire" data-en="🛠️ Skills">🛠️ المهارات وشنو كنعرف ندير</h4>
-                            <p id="outSkills">هنا غادي تبان المهارات ديالك ملي تكتبها فالفورم (مثلاً: الانضباط، العمل الجماعي، الحرفة...).</p>
+                            <h4 data-fr="🛠️ Compétences et savoir-faire" data-en="🛠️ Skills">🛠️ المهارات وشنو كنعرف
+                                ندير</h4>
+                            <p id="outSkills">هنا غادي تبان المهارات ديالك ملي تكتبها فالفورم (مثلاً: الانضباط، العمل
+                                الجماعي، الحرفة...).</p>
                         </div>
 
                         <div class="cv-section">
-                            <h4 data-fr="💼 Expériences et stages" data-en="💼 Experience and internships">💼 التجارب المهنية والسطاجات</h4>
+                            <h4 data-fr="💼 Expériences et stages" data-en="💼 Experience and internships">💼 التجارب
+                                المهنية والسطاجات</h4>
                             <p id="outExp">هنا غادي تبان التجارب أو الخدمات اللي سبق ليك درتيهم.</p>
                         </div>
 
                         <div class="cv-section">
-                            <h4 data-fr="🎓 Études et formation" data-en="🎓 Education and training">🎓 المستوى الدراسي والتكوين</h4>
+                            <h4 data-fr="🎓 Études et formation" data-en="🎓 Education and training">🎓 المستوى الدراسي
+                                والتكوين</h4>
                             <p id="outEdu">المستوى الدراسي أو الدبلوم أو التكوين.</p>
                         </div>
 
@@ -847,7 +1364,9 @@
                             <p id="outLang">الأمازيغية، العربية، الفرنسية...</p>
                         </div>
 
-                        <div class="cv-footer-note" data-fr="CV créé gratuitement via la plateforme « Khadamat Sous - Belfaa »" data-en="CV designed free via the &quot;Khadamat Sous - Belfaa&quot; platform">
+                        <div class="cv-footer-note"
+                            data-fr="CV créé gratuitement via la plateforme « Khadamat Sous - Belfaa »"
+                            data-en="CV designed free via the &quot;Khadamat Sous - Belfaa&quot; platform">
                             تم تصميم هذه السيرة الذاتية مجاناً عبر منصة "خدمة سوس - بلفاع"
                         </div>
                     </div>
@@ -862,55 +1381,99 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a class="brand-footer" href="#" onclick="showHomePage()">
-                        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c1.8 2.6 4.6 3.8 7.5 4v5.2c0 4.6-3.1 8.6-7.5 9.8-4.4-1.2-7.5-5.2-7.5-9.8V6.5c2.9-.2 5.7-1.4 7.5-4Z"/><path d="M9 12.2l2 2 4-4"/></svg></span>
+                        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12 2.5c1.8 2.6 4.6 3.8 7.5 4v5.2c0 4.6-3.1 8.6-7.5 9.8-4.4-1.2-7.5-5.2-7.5-9.8V6.5c2.9-.2 5.7-1.4 7.5-4Z" />
+                                <path d="M9 12.2l2 2 4-4" />
+                            </svg></span>
                         <span class="brand-name">خدمة <em>سوس</em></span>
                     </a>
-                    <p class="footer-slogan" data-fr="Plateforme complète pour les jeunes à Belfaa et alentours : offres en agriculture, menuiserie, mécanique, coiffure et cafés, et CV gratuit pour les jeunes." data-en="Complete youth platform in Belfaa and nearby: farming, carpentry, mechanics, barber and café offers, plus free CVs for young people.">منصة شبابية شاملة فـ بلفاع والنواحي: كنجمعو عروض الفلاحة، النجارة، الميكانيك، الحلاقة، والمقاهي، وكنعاونو الشباب يصاوبو الـ CV ديالهم فابور.</p>
-                    <p class="footer-meta" data-fr="📄 Générateur de CV interactif (Live CV Builder)<br>📍 Belfaa - Province d'Aït Baha" data-en="📄 Interactive CV builder (Live CV Builder)<br>📍 Belfaa - Aït Baha province">📄 مولّد سيرة ذاتية تفاعلي (Live CV Builder)<br>📍 بلفاع - إقليم اشتوكة أيت باها</p>
+                    <p class="footer-slogan"
+                        data-fr="Plateforme complète pour les jeunes à Belfaa et alentours : offres en agriculture, menuiserie, mécanique, coiffure et cafés, et CV gratuit pour les jeunes."
+                        data-en="Complete youth platform in Belfaa and nearby: farming, carpentry, mechanics, barber and café offers, plus free CVs for young people.">
+                        منصة شبابية شاملة فـ بلفاع والنواحي: كنجمعو عروض الفلاحة، النجارة، الميكانيك، الحلاقة، والمقاهي،
+                        وكنعاونو الشباب يصاوبو الـ CV ديالهم فابور.</p>
+                    <p class="footer-meta"
+                        data-fr="📄 Générateur de CV interactif (Live CV Builder)<br>📍 Belfaa - Province d'Aït Baha"
+                        data-en="📄 Interactive CV builder (Live CV Builder)<br>📍 Belfaa - Aït Baha province">📄 مولّد
+                        سيرة ذاتية تفاعلي (Live CV Builder)<br>📍 بلفاع - إقليم اشتوكة أيت باها</p>
                 </div>
                 <div class="footer-column">
                     <h3 data-fr="Liens rapides" data-en="Quick links">روابط سريعة</h3>
-                    <a href="#" onclick="return showServicesPage()" data-fr="Offres de services" data-en="Service offers">عروض الخدمات</a>
-                    <a href="#" onclick="return showStagePage()" data-fr="Offres de stage" data-en="Internship offers">عروض Stage</a>
-                    <a href="#" onclick="return showCVPage()" data-fr="Créer un CV gratuit" data-en="Free CV builder">صاوب CV فابور</a>
-                    <a href="#available" onclick="return goAvailable()" data-fr="Artisans disponibles" data-en="Available artisans">حرفيين وشباب واجدين</a>
-                    <a href="#" onclick="return showHomePage()" data-fr="Zones couvertes" data-en="Covered areas">المناطق المغطاة</a>
-                    <a href="#" onclick="return showHowPage()" data-fr="Comment ça marche ?" data-en="How it works?">كيفاش كيخدم؟</a>
+                    <a href="#" onclick="return showServicesPage()" data-fr="Offres de services"
+                        data-en="Service offers">عروض الخدمات</a>
+                    <a href="#" onclick="return showStagePage()" data-fr="Offres de stage"
+                        data-en="Internship offers">عروض Stage</a>
+                    <a href="#" onclick="return showCVPage()" data-fr="Créer un CV gratuit"
+                        data-en="Free CV builder">صاوب CV فابور</a>
+                    <a href="#available" onclick="return goAvailable()" data-fr="Artisans disponibles"
+                        data-en="Available artisans">حرفيين وشباب واجدين</a>
+                    <a href="#" onclick="return showHomePage()" data-fr="Zones couvertes"
+                        data-en="Covered areas">المناطق المغطاة</a>
+                    <a href="#" onclick="return showHowPage()" data-fr="Comment ça marche ?"
+                        data-en="How it works?">كيفاش كيخدم؟</a>
                 </div>
                 <div class="footer-column social-column">
                     <h3 data-fr="Suivez-nous" data-en="Follow us">تابعونا</h3>
                     <div class="social-links">
-                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h4V4h-4a5 5 0 0 0-5 5v3H6v4h3v5h4v-5h4l1-4h-5V9a1 1 0 0 1 1-1z"/></svg></a>
-                        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M21 8a3 3 0 0 0-2-2c-1.7-.5-7-.5-7-.5s-5.3 0-7 .5a3 3 0 0 0-2 2A31 31 0 0 0 2.5 12 31 31 0 0 0 3 16a3 3 0 0 0 2 2c1.7.5 7 .5 7 .5s5.3 0 7-.5a3 3 0 0 0 2-2 31 31 0 0 0 .5-4 31 31 0 0 0-.5-4zM10 9l5 3-5 3z"/></svg></a>
-                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg></a>
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"
+                                aria-hidden="true">
+                                <path d="M14 8h4V4h-4a5 5 0 0 0-5 5v3H6v4h3v5h4v-5h4l1-4h-5V9a1 1 0 0 1 1-1z" />
+                            </svg></a>
+                        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"
+                                fill-rule="evenodd" aria-hidden="true">
+                                <path
+                                    d="M21 8a3 3 0 0 0-2-2c-1.7-.5-7-.5-7-.5s-5.3 0-7 .5a3 3 0 0 0-2 2A31 31 0 0 0 2.5 12 31 31 0 0 0 3 16a3 3 0 0 0 2 2c1.7.5 7 .5 7 .5s5.3 0 7-.5a3 3 0 0 0 2-2 31 31 0 0 0 .5-4 31 31 0 0 0-.5-4zM10 9l5 3-5 3z" />
+                            </svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <path d="M17.5 6.5h.01" stroke-linecap="round" />
+                            </svg></a>
                         <a class="x-social" href="#" aria-label="X">𝕏</a>
                     </div>
                 </div>
                 <div class="footer-column newsletter">
                     <h3 data-fr="Restez informés" data-en="Stay updated">بقاو على اطلاع</h3>
-                    <p data-fr="Recevez les news de Belfaa et alentours." data-en="Get news from Belfaa and nearby.">توصلو مع أخبار بلفاع والنواحي.</p>
+                    <p data-fr="Recevez les news de Belfaa et alentours." data-en="Get news from Belfaa and nearby.">
+                        توصلو مع أخبار بلفاع والنواحي.</p>
                     <form class="newsletter-form" action="#" method="get" onsubmit="return false;">
                         <label class="sr-only" for="newsletter-email">عنوان بريدك الإلكتروني</label>
-                        <input id="newsletter-email" type="email" placeholder="بريدك الإلكتروني" autocomplete="email" data-ph-fr="Votre e-mail" data-ph-en="Your email">
-                        <button type="submit" aria-label="تسجيل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+                        <input id="newsletter-email" type="email" placeholder="بريدك الإلكتروني" autocomplete="email"
+                            data-ph-fr="Votre e-mail" data-ph-en="Your email">
+                        <button type="submit" aria-label="تسجيل"><svg viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M4 12h15M13 5l7 7-7 7" />
+                            </svg></button>
                     </form>
-                    <small data-fr="Formulaire de démo — l'inscription n'est pas active." data-en="Demo form — signup is not active.">نموذج تجريبي — التسجيل ماشي مفعّل.</small>
+                    <small data-fr="Formulaire de démo — l'inscription n'est pas active."
+                        data-en="Demo form — signup is not active.">نموذج تجريبي — التسجيل ماشي مفعّل.</small>
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
             <div class="footer-bottom-inner">
-                <p data-fr="Tous droits réservés © 2026 - Projet « Khadamat Sous » | Fait à Belfaa ❤️" data-en="All rights reserved © 2026 - &quot;Khadamat Sous&quot; project | Made in Belfaa ❤️">جميع الحقوق محفوظة © 2026 - مشروع "خدمة سوس" | صُمم بـ بلفاع ❤️</p>
+                <p data-fr="Tous droits réservés © 2026 - Projet « Khadamat Sous » | Fait à Belfaa ❤️"
+                    data-en="All rights reserved © 2026 - &quot;Khadamat Sous&quot; project | Made in Belfaa ❤️">جميع
+                    الحقوق محفوظة © 2026 - مشروع "خدمة سوس" | صُمم بـ بلفاع ❤️</p>
                 <div class="footer-languages">
-                    <a href="#" class="flang active" data-f-lang="ar" onclick="return setLang('ar')" lang="ar">العربية</a><span>|</span>
-                    <a href="#" class="flang" data-f-lang="fr" onclick="return setLang('fr')" lang="fr">Français</a><span>|</span>
+                    <a href="#" class="flang active" data-f-lang="ar" onclick="return setLang('ar')"
+                        lang="ar">العربية</a><span>|</span>
+                    <a href="#" class="flang" data-f-lang="fr" onclick="return setLang('fr')"
+                        lang="fr">Français</a><span>|</span>
                     <a href="#" class="flang" data-f-lang="en" onclick="return setLang('en')" lang="en">English</a>
                 </div>
-                <a class="back-top" href="#" aria-label="العودة إلى الأعلى" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a>
+                <a class="back-top" href="#" aria-label="العودة إلى الأعلى"
+                    onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a>
             </div>
         </div>
     </footer>
 
     <script src="index.js"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d6f1b2eb0ddc31',t:'MTc5Nzg1NjcwOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d6f1b2eb0ddc31',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+    <script>(function () { function c() { var b = a.contentDocument || (a.contentWindow && a.contentWindow.document); if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'a6d6f1b2eb0ddc31',t:'MTc5Nzg1NjcwOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d6f1b2eb0ddc31',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
 </html>
